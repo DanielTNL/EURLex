@@ -1,11 +1,418 @@
 {
   "schema": "timeline.v1",
   "window": {
-    "start": "2026-12-02T15:35:54.925932+00:00",
-    "end": "2026-12-09T15:35:54.925932+00:00",
+    "start": "2026-12-03T00:29:25.922052+00:00",
+    "end": "2026-12-10T00:29:25.922052+00:00",
     "timezone": "Europe/Amsterdam"
   },
   "events": [
+    {
+      "date": "2026-12-10T00:29:24.191181+00:00",
+      "title": "EUR-Lex - 62025TJ0783 - EN - EUR-Lex",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62025TJ0783",
+      "doc_type": "Award/Grant",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [
+        "Space/EO",
+        "Cybersecurity",
+        "Advanced_Materials",
+        "Energy_Tech"
+      ],
+      "stage": "NA",
+      "short": "Do you want to help improving EUR-Lex ? This is a list of experimental features that you can enable. These features are still under development; they are not fully tested, and might reduce EUR-Lex stability. Don't forget to give your",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-10T00:29:21.955042+00:00",
+      "title": "EUR-Lex - ST_17083_2026_INIT - EN - EUR-Lex",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CONSIL%3AST_17083_2026_INIT",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "Do you want to help improving EUR-Lex ? This is a list of experimental features that you can enable. These features are still under development; they are not fully tested, and might reduce EUR-Lex stability. Don't forget to give your",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-10T00:29:19.714654+00:00",
+      "title": "EUR-Lex - COM:2026:1181:FIN - EN - EUR-Lex",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=COM%3A2026%3A1181%3AFIN",
+      "doc_type": "Report",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [
+        "AI/Autonomy",
+        "Advanced_Semiconductors",
+        "Space/EO",
+        "Cybersecurity",
+        "Advanced_Materials",
+        "Energy_Tech"
+      ],
+      "stage": "NA",
+      "short": "Do you want to help improving EUR-Lex ? This is a list of experimental features that you can enable. These features are still under development; they are not fully tested, and might reduce EUR-Lex stability. Don't forget to give your",
+      "amounts": [
+        {
+          "amount": 7700000000.0,
+          "currency": "EUR"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10T00:29:17.068855+00:00",
+      "title": "EUR-Lex - 52026AB0040 - EN - EUR-Lex",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A52026AB0040",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "Do you want to help improving EUR-Lex ? This is a list of experimental features that you can enable. These features are still under development; they are not fully tested, and might reduce EUR-Lex stability. Don't forget to give your",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-10T00:29:14.673425+00:00",
+      "title": "Decision - 4 December 2026 - EN - EUR-Lex",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026M12609",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "Do you want to help improving EUR-Lex ? This is a list of experimental features that you can enable. These features are still under development; they are not fully tested, and might reduce EUR-Lex stability. Don't forget to give your",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-10T00:29:12.062872+00:00",
+      "title": "Decision - 3 December 2026 - EN - EUR-Lex",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026M12588",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "Do you want to help improving EUR-Lex ? This is a list of experimental features that you can enable. These features are still under development; they are not fully tested, and might reduce EUR-Lex stability. Don't forget to give your",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-10T00:29:09.804654+00:00",
+      "title": "CELEX:32026M12615: Commission Decision of 07/12/2026 declaring a concentration to be compatible with the common market (Case No COMP/M.12615 - IIF / IDEX GROUP) according to Council Regulation (EC) No 139/2004 (Only the English text is authentic)",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:32026M12615",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 10 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:32026M12615",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-10T00:29:08.316993+00:00",
+      "title": "COM:2026:1185:FIN: Proposal for a REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL amending Regulation (EU) 2018/858 of the European Parliament and of the Council for the purposes of strengthening the resilience of the internal market against certain risks affecting its economic security",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=COM:2026:1185:FIN",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 10 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=COM:2026:1185:FIN",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-10T00:29:06.829864+00:00",
+      "title": "CONSIL:ST_17077_2026_ADD_1: ANNEX to the Proposal for a REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL establishing a framework for reducing or preventing high-risk dependencies by accelerating the diversification of supplies of goods and services, and amending Regulation 2026/1386 of the European Parliament and of the Council",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CONSIL:ST_17077_2026_ADD_1",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 10 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CONSIL:ST_17077_2026_ADD_1",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-10T00:29:05.163229+00:00",
+      "title": "CELEX:02011L0016-20300101: Council Directive 2011/16/EU of 15 February 2011 on administrative cooperation in the field of taxation and repealing Directive 77/799/EEC",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:02011L0016-20300101",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 10 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:02011L0016-20300101",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-10T00:29:03.591553+00:00",
+      "title": "COM:2026:1180:FIN: COMMUNICATION FROM THE COMMISSION TO THE EUROPEAN PARLIAMENT AND THE COUNCIL DiversifyEU: Accelerating Europe's Supply Resilience",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=COM:2026:1180:FIN",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 10 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=COM:2026:1180:FIN",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-10T00:29:02.069184+00:00",
+      "title": "CELEX:32026M12701: Commission Decision of 07/12/2026 declaring a concentration to be compatible with the common market (Case No COMP/M.12701 - KOCH / CHEYNE WALK TRUST / GETTY IMAGES) according to Council Regulation (EC) No 139/2004 (Only the English text is authentic)",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:32026M12701",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 10 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:32026M12701",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-10T00:29:00.478561+00:00",
+      "title": "CELEX:02014R0833-20261127: Council Regulation (EU) No 833/2014 of 31 July 2014 concerning restrictive measures in view of Russia's actions destabilising the situation in Ukraine",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:02014R0833-20261127",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 10 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:02014R0833-20261127",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-10T00:28:58.887889+00:00",
+      "title": "COM:2026:1187:FIN: Proposal for a REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL on the protection of poultry of the species Gallus gallus repealing Council Directives 1999/74/EC and 2007/43/EC",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=COM:2026:1187:FIN",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 10 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=COM:2026:1187:FIN",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-10T00:28:57.461480+00:00",
+      "title": "CONSIL:ST_17077_2026_INIT: Proposal for a REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL establishing a framework for reducing or preventing high-risk dependencies by accelerating the diversification of supplies of goods and services, and amending Regulation 2026/1386 of the European Parliament and of the Council",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CONSIL:ST_17077_2026_INIT",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 10 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CONSIL:ST_17077_2026_INIT",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-10T00:28:55.848485+00:00",
+      "title": "SWD:2026:1187:FIN: COMMISSION STAFF WORKING DOCUMENT Subsidiarity Grid Accompanying the document Proposal for a REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL on the protection of poultry of the species Gallus gallus repealing Council Directives 1999/74/EC and 2007/43/EC",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=SWD:2026:1187:FIN",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 10 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=SWD:2026:1187:FIN",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-10T00:28:54.300686+00:00",
+      "title": "COM:2026:1182:FIN: Proposal for a REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL amending Regulation (EU) 2016/1036 on protection against dumped imports from countries not members of the European Union, Regulation (EU) 2016/1037 on protection against subsidised imports from countries not members of the European Union and Regulation (EU) No 182/2011 laying down the rules and general principles concerning mechanisms for control by Member States of the Commission's exercise of implementing powers",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=COM:2026:1182:FIN",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 10 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=COM:2026:1182:FIN",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-10T00:28:52.638957+00:00",
+      "title": "SWD:2026:1180:FIN: COMMISSION STAFF WORKING DOCUMENT Accompanying the document COMMUNICATION FROM THE COMMISSION TO THE EUROPEAN PARLIAMENT AND THE COUNCIL DiversifyEU: Accelerating Europe's Supply Resilience",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=SWD:2026:1180:FIN",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 10 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=SWD:2026:1180:FIN",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-10T00:28:51.136392+00:00",
+      "title": "CONSIL:ST_17086_2026_INIT: Proposal for a REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL amending Regulation (EU) No 654/2014 concerning the exercise of the Union's rights for the application and enforcement of international trade rules",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CONSIL:ST_17086_2026_INIT",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 10 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CONSIL:ST_17086_2026_INIT",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-10T00:28:49.555421+00:00",
+      "title": "PI_COM:SEC(2026)1187:",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=PI_COM:SEC(2026)1187",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 10 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=PI_COM:SEC(2026)1187",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-10T00:28:47.961633+00:00",
+      "title": "CONSIL:ST_16912_2026_INIT: Proposal for a Regulation of the European Parliament and the Council amending Regulation (EU) 2023/956 as regards the extension of its scope to downstream goods and anti-circumvention measures – Letter to the Chair of the European Parliament Committee on the Environment, Climate and Food Safety (ENVI)",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CONSIL:ST_16912_2026_INIT",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 10 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CONSIL:ST_16912_2026_INIT",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-10T00:28:46.542647+00:00",
+      "title": "CELEX:62024TJ0057: Judgment of the General Court (Fifth Chamber) of 9 December 2026.#Coöperatieve Rabobank U.A. v European Commission.#Competition – Agreements, decisions and concerted practices – Euro-denominated supra-sovereign bond, foreign sovereign bond, agency bond and Government Guaranteed bond sector – Decision finding an infringement of Article 101 TFEU and Article 53 of the EEA Agreement – Coordination of trading and pricing strategies – Exchanges of commercially sensitive information – Single and continuous infringement – Restriction of competition by object – Calculation of the amount of the fine – Basic amount – Proxy for the value of sales – Unlimited jurisdiction.#Case T-57/24.",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:62024TJ0057",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 10 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:62024TJ0057",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-10T00:28:45.063967+00:00",
+      "title": "COM:2026:1183:FIN: Proposal for a REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL amending Regulation (EU) No 654/2014 concerning the exercise of the Union’s rights for the application and enforcement of international trade rules",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=COM:2026:1183:FIN",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 10 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=COM:2026:1183:FIN",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-10T00:28:43.363313+00:00",
+      "title": "CELEX:62025TJ0872: Judgment of the General Court (Seventh Chamber) of 9 December 2026.#Fiterman Pharma SRL v European Union Intellectual Property Office.#EU trade mark – Invalidity proceedings – EU word mark PROPOSEPT – Absolute ground for invalidity – Bad faith – Article 51(1)(b) of Regulation (EC) No 40/90.#Case T-872/25.",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:62025TJ0872",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 10 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:62025TJ0872",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-10T00:28:41.886823+00:00",
+      "title": "CELEX:02020D1999-20261116: Council Decision (CFSP) 2020/1999 of 7 December 2020 concerning restrictive measures against serious human rights violations and abuses",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:02020D1999-20261116",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 10 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:02020D1999-20261116",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-10T00:28:39.900551+00:00",
+      "title": "CELEX:02011D0486-20260924: Council Decision 2011/486/CFSP of 1 August 2011 concerning restrictive measures directed against certain individuals, groups, undertakings and entities in view of the situation in Afghanistan",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:02011D0486-20260924",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 10 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:02011D0486-20260924",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-10T00:28:38.284957+00:00",
+      "title": "CELEX:02014A0830(01)-20261119: Association Agreement between the European Union and the European Atomic Energy Community and their Member States, of the one part, and the Republic of Moldova, of the other part",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:02014A0830(01)-20261119",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 10 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:02014A0830(01)-20261119",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-10T00:28:36.586666+00:00",
+      "title": "SWD:2026:1189:FIN: COMMISSION STAFF WORKING DOCUMENT EXECUTIVE SUMMARY OF THE IMPACT ASSESSMENT REPORT on the welfare standards of laying hens, broilers and pigs Accompanying the document Proposal for a REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL on the protection of poultry of the species Gallus gallus, repealing Council Directives 1999/74/EC and 2007/43/EC",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=SWD:2026:1189:FIN",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 10 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=SWD:2026:1189:FIN",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-10T00:28:34.589630+00:00",
+      "title": "SWD:2026:1188:FIN: COMMISSION STAFF WORKING DOCUMENT IMPACT ASSESSMENT REPORT on the welfare standards of laying hens, broilers and pigs MAIN REPORT Accompanying the document Proposal for a REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL on the protection of poultry of the species Gallus gallus, repealing Council Directives 1999/74/EC and 2007/43/EC",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=SWD:2026:1188:FIN",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 10 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=SWD:2026:1188:FIN",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-10T00:28:30.447410+00:00",
+      "title": "EUR-Lex - ST_17059_2026_INIT - EN - EUR-Lex",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CONSIL%3AST_17059_2026_INIT",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "Do you want to help improving EUR-Lex ? This is a list of experimental features that you can enable. These features are still under development; they are not fully tested, and might reduce EUR-Lex stability. Don't forget to give your",
+      "amounts": []
+    },
     {
       "date": "2026-12-09T15:35:53.233071+00:00",
       "title": "CELEX:52026SC1152: COMMISSION STAFF WORKING DOCUMENT EXECUTIVE SUMMARY OF THE IMPACT ASSESSMENT REPORT Accompanying the document Proposal for a REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL on strengthening energy security in the electricity and gas sectors, amending Regulations (EU) 2019/942 and (EU) 2024/1789, and repealing Regulations (EU) 2017/1938 and (EU) 2019/941",
