@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T00:31:47.749948+00:00",
+  "generated_at": "2026-12-10T17:29:09.342057+00:00",
   "latest_end_date": "2026-12-10",
   "items": [
     {
@@ -13,7 +13,6 @@
       "key_points": [
         "CONSIL:ST 6497 2026 INIT: Proposal for a REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL on the acceleration of permit-granting fo…",
         "CONSIL:ST 10572 2026 INIT: Proposal for a DIRECTIVE OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL amending Directives 2009/43/EC and 2009/8…",
-        "Judgment of the General Court (Third Chamber) of 10 June 2026 (Extracts): IQ v European Defence Agency: Civil service – Members of the temp…",
         "Judgment of the General Court (Third Chamber) of 10 June 2026 (Extracts): IQ v European Defence Agency: Civil service – Members of the temp…"
       ],
       "sections": [
@@ -37,9 +36,9 @@
       "categories": [
         "Other/NA",
         "daily",
+        "Cybersecurity",
         "Defence & Security",
         "CMU & Financial Markets",
-        "Cybersecurity",
         "De-risking & Investment",
         "Other",
         "AI/Autonomy"
@@ -48,8 +47,23 @@
         {
           "id": "rep-2026-12-10-df5b3c24a76cb359",
           "title": "Daily Digest — 2026-12-10",
-          "summary": "_Items in last 24h: 80_ 1. EUR-Lex - 62025TJ0783 - EN - EUR-Lex Bron: eur-lex.europa.eu · Datum: 2026-12-10T00:29:24.191181+00:00 Programma: Other/NA Tech: Space/EO, Cybersecurity, Advanced_Materials, Energy_Tech Do you want to help improving EUR-Lex ? This is a list of experimental features that you can enable. These features are still under development; they are not fully tested, and might reduce EUR-Lex stability. Don't forget to give your feedback! This document is an excerpt from the EUR-Lex website EU law EU…",
+          "summary": "_Items in last 24h: 78_ 1. CELEX:32026M12588: Commission Decision of 03/12/2026 declaring a concentration to be compatible with the common market (Case No COMP/M.12588 - IGNIS P2X / ACCIONA DATA CENTERS / ACCIONA DESARROLLOS Y PROYECTOS RENOVABLES / IGNIS DATA EPTA AND ESTRIBO SOLAR) according to Council Regulation (EC) No 139/2004 (Only the English text is authentic) Bron: eur-lex.europa.eu · Datum: 2026-12-10T17:22:18.553864+00:00 Programma: Other/NA",
           "url": "https://github.com/DanielTNL/EURLex/blob/main/reports/daily/2026-12-10.md",
+          "kind": "report",
+          "source": "EURLex reports",
+          "date": "2026-12-10",
+          "categories": [
+            "daily"
+          ],
+          "tags": [
+            "daily"
+          ]
+        },
+        {
+          "id": "rep-2026-12-10-bbe85e98ac75a7e6",
+          "title": "EUR-Lex Daily Digest — 2026-12-10",
+          "summary": "Procurement:Contract Notice: ECB - PRO-3412417372 - Investment management services for pension fund asset (857280-2026).; CONSIL:WK_14944_2026_INIT: Financial Services Attachés Working Party on Financial Services and Banking Union (MISP - ESMAR), 29 September 2026 - Agenda; CONSIL:WK_14874_2026_INIT: Working Party on Financial Services and Banking Union (MISP), 29 September 2026 - ESMA Regulation Presidency Discussion Paper; CELEX:52026SC1188: COMMISSION STAFF WORKING DOCUMENT IMPACT ASSESSMENT REPORT on the welfa…",
+          "url": "https://github.com/DanielTNL/EURLex/blob/main/reports/2026-12-10.md",
           "kind": "report",
           "source": "EURLex reports",
           "date": "2026-12-10",
@@ -73,9 +87,9 @@
           ],
           "tags": [
             "EU",
-            "Defence & Security",
+            "law",
             "EUR-Lex",
-            "law"
+            "Defence & Security"
           ]
         },
         {
@@ -91,9 +105,9 @@
           ],
           "tags": [
             "EU",
-            "Defence & Security",
+            "law",
             "EUR-Lex",
-            "law"
+            "Defence & Security"
           ]
         },
         {
@@ -109,11 +123,13 @@
           ],
           "tags": [
             "EU",
-            "Defence & Security",
+            "law",
             "EUR-Lex",
-            "law"
+            "Defence & Security"
           ]
-        },
+        }
+      ],
+      "related_documents": [
         {
           "id": "15e7bade44129261",
           "title": "Judgment of the General Court (Third Chamber) of 10 June 2026 (Extracts): IQ v European Defence Agency: Civil service – Members of the temporary staff – EDA staff – Refusal of the request to initiate an invalidity procedure – Article 77 of the EDA Staff Regulations – Abuse of rights – Error of assessment: Case T-204/25.",
@@ -127,13 +143,11 @@
           ],
           "tags": [
             "EU",
-            "Defence & Security",
+            "law",
             "EUR-Lex",
-            "law"
+            "Defence & Security"
           ]
-        }
-      ],
-      "related_documents": [
+        },
         {
           "id": "96939d592604ab94",
           "title": "COMMUNICATION FROM THE COMMISSION TO THE EUROPEAN PARLIAMENT, THE COUNCIL, THE EUROPEAN ECONOMIC AND SOCIAL COMMITTEE AND THE COMMITTEE OF THE REGIONS RESourceEU Action Plan Accelerating our critical raw materials strategy to adapt to a new reality",
@@ -146,10 +160,10 @@
             "De-risking & Investment"
           ],
           "tags": [
-            "De-risking & Investment",
             "EU",
+            "law",
             "EUR-Lex",
-            "law"
+            "De-risking & Investment"
           ]
         },
         {
@@ -164,10 +178,10 @@
             "De-risking & Investment"
           ],
           "tags": [
-            "De-risking & Investment",
             "EU",
+            "law",
             "EUR-Lex",
-            "law"
+            "De-risking & Investment"
           ]
         },
         {
@@ -182,10 +196,10 @@
             "De-risking & Investment"
           ],
           "tags": [
-            "De-risking & Investment",
             "EU",
+            "law",
             "EUR-Lex",
-            "law"
+            "De-risking & Investment"
           ]
         },
         {
@@ -200,10 +214,10 @@
             "De-risking & Investment"
           ],
           "tags": [
-            "De-risking & Investment",
             "EU",
+            "law",
             "EUR-Lex",
-            "law"
+            "De-risking & Investment"
           ]
         },
         {
@@ -218,28 +232,10 @@
             "De-risking & Investment"
           ],
           "tags": [
-            "De-risking & Investment",
             "EU",
-            "EUR-Lex",
-            "law"
-          ]
-        },
-        {
-          "id": "ffba2e3d2b094c79",
-          "title": "COMMISSION STAFF WORKING DOCUMENT Accompanying the document COMMUNICATION FROM THE COMMISSION TO THE EUROPEAN PARLIAMENT, THE COUNCIL, THE EUROPEAN CENTRAL BANK, THE EUROPEAN ECONOMIC AND SOCIAL COMMITEE AND THE COMMITTEE OF THE REGIONS Competitiveness of the Banking Sector and the Single Market in Banking",
-          "summary": "",
-          "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:52026SC0615",
-          "kind": "post",
-          "source": "EUR-Lex",
-          "date": "2026-12-10",
-          "categories": [
-            "Other"
-          ],
-          "tags": [
-            "EU",
-            "EUR-Lex",
             "law",
-            "Other"
+            "EUR-Lex",
+            "De-risking & Investment"
           ]
         }
       ],
