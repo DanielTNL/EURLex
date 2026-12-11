@@ -9,7 +9,6 @@
   "key_points": [
     "CONSIL:ST 6497 2026 INIT: Proposal for a REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL on the acceleration of permit-granting fo…",
     "CONSIL:ST 10572 2026 INIT: Proposal for a DIRECTIVE OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL amending Directives 2009/43/EC and 2009/8…",
-    "Judgment of the General Court (Third Chamber) of 10 June 2026 (Extracts): IQ v European Defence Agency: Civil service – Members of the temp…",
     "Judgment of the General Court (Third Chamber) of 10 June 2026 (Extracts): IQ v European Defence Agency: Civil service – Members of the temp…"
   ],
   "sections": [
@@ -44,8 +43,23 @@
     {
       "id": "rep-2026-12-11-70f71919535dfc06",
       "title": "Daily Digest — 2026-12-11",
-      "summary": "_Items in last 24h: 79_ 1. CONSIL:ST_17102_2026_INIT: REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL amending Regulation (EU) 2016/1628 as regards the inclusion of hydrogen as a reference fuel for the testing of an engine type or engine family - Mandate for negotiations with the European Parliament Bron: eur-lex.europa.eu · Datum: 2026-12-11T02:59:57.589221+00:00 Programma: Other/NA",
+      "summary": "_Items in last 24h: 73_ 1. CONSIL:ST_17033_2026_INIT: REPORT FROM THE COMMISSION TO THE COUNCIL AND THE EUROPEAN PARLIAMENT on the indicative projections of the annual consumption of critical raw materials in 2030, 2040 and 2050, and indicative benchmarks for extraction and processing per strategic raw material for 2030 pursuant to Article 44(1) of the Critical Raw Materials Act Bron: eur-lex.europa.eu · Datum: 2026-12-11T18:45:19.672999+00:00 Programma: Other/NA",
       "url": "https://github.com/DanielTNL/EURLex/blob/main/reports/daily/2026-12-11.md",
+      "kind": "report",
+      "source": "EURLex reports",
+      "date": "2026-12-11",
+      "categories": [
+        "daily"
+      ],
+      "tags": [
+        "daily"
+      ]
+    },
+    {
+      "id": "rep-2026-12-11-641029439b9e8769",
+      "title": "EUR-Lex Daily Digest — 2026-12-11",
+      "summary": "Effective macroprudential policy relies on a well-designed institutional framework to counter inaction bias and respond promptly to systemic risks.; CELEX:32026O2590: Guideline (EU) 2026/2590 of the European Central Bank of 22 September 2026 amending Guideline (EU) 2016/65 on the valuation haircuts applied in the implementation of the Eurosystem monetary policy framework (ECB/2015/35) (ECB/2026/27); CELEX:32026O2590: Guideline (EU) 2026/2590 of the European Central Bank of 22 September 2026 amending Guideline (EU)…",
+      "url": "https://github.com/DanielTNL/EURLex/blob/main/reports/2026-12-11.md",
       "kind": "report",
       "source": "EURLex reports",
       "date": "2026-12-11",
@@ -68,9 +82,9 @@
         "Defence & Security"
       ],
       "tags": [
-        "law",
-        "EUR-Lex",
         "EU",
+        "EUR-Lex",
+        "law",
         "Defence & Security"
       ]
     },
@@ -86,9 +100,9 @@
         "Defence & Security"
       ],
       "tags": [
-        "law",
-        "EUR-Lex",
         "EU",
+        "EUR-Lex",
+        "law",
         "Defence & Security"
       ]
     },
@@ -104,12 +118,14 @@
         "Defence & Security"
       ],
       "tags": [
-        "law",
-        "EUR-Lex",
         "EU",
+        "EUR-Lex",
+        "law",
         "Defence & Security"
       ]
-    },
+    }
+  ],
+  "related_documents": [
     {
       "id": "15e7bade44129261",
       "title": "Judgment of the General Court (Third Chamber) of 10 June 2026 (Extracts): IQ v European Defence Agency: Civil service – Members of the temporary staff – EDA staff – Refusal of the request to initiate an invalidity procedure – Article 77 of the EDA Staff Regulations – Abuse of rights – Error of assessment: Case T-204/25.",
@@ -122,14 +138,12 @@
         "Defence & Security"
       ],
       "tags": [
-        "law",
-        "EUR-Lex",
         "EU",
+        "EUR-Lex",
+        "law",
         "Defence & Security"
       ]
-    }
-  ],
-  "related_documents": [
+    },
     {
       "id": "96939d592604ab94",
       "title": "COMMUNICATION FROM THE COMMISSION TO THE EUROPEAN PARLIAMENT, THE COUNCIL, THE EUROPEAN ECONOMIC AND SOCIAL COMMITTEE AND THE COMMITTEE OF THE REGIONS RESourceEU Action Plan Accelerating our critical raw materials strategy to adapt to a new reality",
@@ -142,10 +156,10 @@
         "De-risking & Investment"
       ],
       "tags": [
-        "law",
-        "EUR-Lex",
         "De-risking & Investment",
-        "EU"
+        "EU",
+        "EUR-Lex",
+        "law"
       ]
     },
     {
@@ -160,10 +174,10 @@
         "De-risking & Investment"
       ],
       "tags": [
-        "law",
-        "EUR-Lex",
         "De-risking & Investment",
-        "EU"
+        "EU",
+        "EUR-Lex",
+        "law"
       ]
     },
     {
@@ -178,10 +192,10 @@
         "De-risking & Investment"
       ],
       "tags": [
-        "law",
-        "EUR-Lex",
         "De-risking & Investment",
-        "EU"
+        "EU",
+        "EUR-Lex",
+        "law"
       ]
     },
     {
@@ -196,10 +210,10 @@
         "De-risking & Investment"
       ],
       "tags": [
-        "law",
-        "EUR-Lex",
         "De-risking & Investment",
-        "EU"
+        "EU",
+        "EUR-Lex",
+        "law"
       ]
     },
     {
@@ -214,28 +228,10 @@
         "De-risking & Investment"
       ],
       "tags": [
-        "law",
-        "EUR-Lex",
         "De-risking & Investment",
-        "EU"
-      ]
-    },
-    {
-      "id": "ffba2e3d2b094c79",
-      "title": "COMMISSION STAFF WORKING DOCUMENT Accompanying the document COMMUNICATION FROM THE COMMISSION TO THE EUROPEAN PARLIAMENT, THE COUNCIL, THE EUROPEAN CENTRAL BANK, THE EUROPEAN ECONOMIC AND SOCIAL COMMITEE AND THE COMMITTEE OF THE REGIONS Competitiveness of the Banking Sector and the Single Market in Banking",
-      "summary": "",
-      "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:52026SC0615",
-      "kind": "post",
-      "source": "EUR-Lex",
-      "date": "2026-12-11",
-      "categories": [
-        "Other"
-      ],
-      "tags": [
-        "law",
-        "Other",
+        "EU",
         "EUR-Lex",
-        "EU"
+        "law"
       ]
     }
   ],
