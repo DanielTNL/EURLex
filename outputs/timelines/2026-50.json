@@ -1,11 +1,360 @@
 {
   "schema": "timeline.v1",
   "window": {
-    "start": "2026-12-04T18:45:21.299745+00:00",
-    "end": "2026-12-11T18:45:21.299745+00:00",
+    "start": "2026-12-05T03:00:21.919416+00:00",
+    "end": "2026-12-12T03:00:21.919416+00:00",
     "timezone": "Europe/Amsterdam"
   },
   "events": [
+    {
+      "date": "2026-12-12T03:00:20.028764+00:00",
+      "title": "European Economic and Social Committee",
+      "url": "https://eur-lex.europa.eu/browse/institutions/eco-social.html",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [
+        "Cybersecurity"
+      ],
+      "stage": "NA",
+      "short": "Do you want to help improving EUR-Lex ? This is a list of experimental features that you can enable. These features are still under development; they are not fully tested, and might reduce EUR-Lex stability. Don't forget to give your",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-12T03:00:17.919614+00:00",
+      "title": "Court of Auditors",
+      "url": "https://eur-lex.europa.eu/browse/institutions/auditors.html",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "Do you want to help improving EUR-Lex ? This is a list of experimental features that you can enable. These features are still under development; they are not fully tested, and might reduce EUR-Lex stability. Don't forget to give your",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-12T03:00:15.764602+00:00",
+      "title": "European Central Bank",
+      "url": "https://eur-lex.europa.eu/browse/institutions/bank.html",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "Do you want to help improving EUR-Lex ? This is a list of experimental features that you can enable. These features are still under development; they are not fully tested, and might reduce EUR-Lex stability. Don't forget to give your",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-12T03:00:13.716872+00:00",
+      "title": "Court of Justice of the European Union",
+      "url": "https://eur-lex.europa.eu/browse/institutions/justice.html",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "Do you want to help improving EUR-Lex ? This is a list of experimental features that you can enable. These features are still under development; they are not fully tested, and might reduce EUR-Lex stability. Don't forget to give your",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-12T03:00:11.469556+00:00",
+      "title": "European Commission",
+      "url": "https://eur-lex.europa.eu/browse/institutions/eu-commission.html",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "Do you want to help improving EUR-Lex ? This is a list of experimental features that you can enable. These features are still under development; they are not fully tested, and might reduce EUR-Lex stability. Don't forget to give your",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-12T03:00:09.027760+00:00",
+      "title": "Council",
+      "url": "https://eur-lex.europa.eu/browse/institutions/council.html",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "Do you want to help improving EUR-Lex ? This is a list of experimental features that you can enable. These features are still under development; they are not fully tested, and might reduce EUR-Lex stability. Don't forget to give your",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-12T03:00:06.685295+00:00",
+      "title": "European Council",
+      "url": "https://eur-lex.europa.eu/browse/institutions/eu-council.html",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "Do you want to help improving EUR-Lex ? This is a list of experimental features that you can enable. These features are still under development; they are not fully tested, and might reduce EUR-Lex stability. Don't forget to give your",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-12T03:00:04.384810+00:00",
+      "title": "European Parliament",
+      "url": "https://eur-lex.europa.eu/browse/institutions/eu-parliament.html",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "Do you want to help improving EUR-Lex ? This is a list of experimental features that you can enable. These features are still under development; they are not fully tested, and might reduce EUR-Lex stability. Don't forget to give your",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-12T03:00:02.461202+00:00",
+      "title": "Summaries of EU legislation",
+      "url": "https://eur-lex.europa.eu/browse/summaries.html",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "Do you want to help improving EUR-Lex ? This is a list of experimental features that you can enable. These features are still under development; they are not fully tested, and might reduce EUR-Lex stability. Don't forget to give your",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-12T03:00:00.433759+00:00",
+      "title": "Lawmaking procedures",
+      "url": "https://eur-lex.europa.eu/collection/legislative-procedures.html",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [
+        "AI/Autonomy",
+        "Cybersecurity"
+      ],
+      "stage": "NA",
+      "short": "Do you want to help improving EUR-Lex ? This is a list of experimental features that you can enable. These features are still under development; they are not fully tested, and might reduce EUR-Lex stability. Don't forget to give your",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-12T02:59:58.496008+00:00",
+      "title": "EFTA documents",
+      "url": "https://eur-lex.europa.eu/collection/eu-law/efta.html",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [
+        "Cybersecurity"
+      ],
+      "stage": "NA",
+      "short": "Do you want to help improving EUR-Lex ? This is a list of experimental features that you can enable. These features are still under development; they are not fully tested, and might reduce EUR-Lex stability. Don't forget to give your",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-12T02:59:56.389371+00:00",
+      "title": "Preparatory documents",
+      "url": "https://eur-lex.europa.eu/collection/eu-law/pre-acts.html",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "Do you want to help improving EUR-Lex ? This is a list of experimental features that you can enable. These features are still under development; they are not fully tested, and might reduce EUR-Lex stability. Don't forget to give your",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-12T02:59:53.850790+00:00",
+      "title": "International agreements",
+      "url": "https://eur-lex.europa.eu/collection/eu-law/inter-agree.html",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "Do you want to help improving EUR-Lex ? This is a list of experimental features that you can enable. These features are still under development; they are not fully tested, and might reduce EUR-Lex stability. Don't forget to give your",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-12T02:59:51.799418+00:00",
+      "title": "Consolidated texts",
+      "url": "https://eur-lex.europa.eu/collection/eu-law/consleg.html",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "Do you want to help improving EUR-Lex ? This is a list of experimental features that you can enable. These features are still under development; they are not fully tested, and might reduce EUR-Lex stability. Don't forget to give your",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-12T02:59:49.698394+00:00",
+      "title": "Legal acts",
+      "url": "https://eur-lex.europa.eu/collection/eu-law/legal-acts/recent.html",
+      "doc_type": "Report",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "Do you want to help improving EUR-Lex ? This is a list of experimental features that you can enable. These features are still under development; they are not fully tested, and might reduce EUR-Lex stability. Don't forget to give your",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-12T02:59:47.826819+00:00",
+      "title": "Chronological overview",
+      "url": "https://eur-lex.europa.eu/collection/eu-law/treaties/treaties-overview.html",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "Do you want to help improving EUR-Lex ? This is a list of experimental features that you can enable. These features are still under development; they are not fully tested, and might reduce EUR-Lex stability. Don't forget to give your",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-12T02:59:45.887426+00:00",
+      "title": "Other treaties and protocols",
+      "url": "https://eur-lex.europa.eu/collection/eu-law/treaties/treaties-other.html",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "Do you want to help improving EUR-Lex ? This is a list of experimental features that you can enable. These features are still under development; they are not fully tested, and might reduce EUR-Lex stability. Don't forget to give your",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-12T02:59:43.945959+00:00",
+      "title": "Accession Treaties",
+      "url": "https://eur-lex.europa.eu/collection/eu-law/treaties/treaties-accession.html",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "Do you want to help improving EUR-Lex ? This is a list of experimental features that you can enable. These features are still under development; they are not fully tested, and might reduce EUR-Lex stability. Don't forget to give your",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-12T02:59:41.911385+00:00",
+      "title": "Founding Treaties",
+      "url": "https://eur-lex.europa.eu/collection/eu-law/treaties/treaties-founding.html",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "Do you want to help improving EUR-Lex ? This is a list of experimental features that you can enable. These features are still under development; they are not fully tested, and might reduce EUR-Lex stability. Don't forget to give your",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-12T02:59:40.137884+00:00",
+      "title": "Treaties currently in force",
+      "url": "https://eur-lex.europa.eu/collection/eu-law/treaties/treaties-force.html",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "Do you want to help improving EUR-Lex ? This is a list of experimental features that you can enable. These features are still under development; they are not fully tested, and might reduce EUR-Lex stability. Don't forget to give your",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-12T02:59:37.780528+00:00",
+      "title": "Help - EUR-Lex",
+      "url": "https://eur-lex.europa.eu/content/help.html",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "Do you want to help improving EUR-Lex ? This is a list of experimental features that you can enable. These features are still under development; they are not fully tested, and might reduce EUR-Lex stability. Don't forget to give your",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-12T02:59:35.797278+00:00",
+      "title": "EU law - EUR-Lex",
+      "url": "https://eur-lex.europa.eu/homepage.html",
+      "doc_type": "Report",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [
+        "Cybersecurity"
+      ],
+      "stage": "NA",
+      "short": "Do you want to help improving EUR-Lex ? This is a list of experimental features that you can enable. These features are still under development; they are not fully tested, and might reduce EUR-Lex stability. Don't forget to give your",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-12T02:59:31.627183+00:00",
+      "title": "Feedback",
+      "url": "https://eur-lex.europa.eu/experimental-features.html?action=confirmFeedback",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "Do you want to help improving EUR-Lex ? This is a list of experimental features that you can enable. These features are still under development; they are not fully tested, and might reduce EUR-Lex stability. Don't forget to give your",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-12T02:59:29.687149+00:00",
+      "title": "EU law - EUR-Lex",
+      "url": "https://eur-lex.europa.eu/homepage.html?lang=en",
+      "doc_type": "Report",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [
+        "Cybersecurity"
+      ],
+      "stage": "NA",
+      "short": "Do you want to help improving EUR-Lex ? This is a list of experimental features that you can enable. These features are still under development; they are not fully tested, and might reduce EUR-Lex stability. Don't forget to give your",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-12T02:59:27.640341+00:00",
+      "title": "My searches",
+      "url": "https://eur-lex.europa.eu/my-eurlex/my-queries.html",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "Do you want to help improving EUR-Lex ? This is a list of experimental features that you can enable. These features are still under development; they are not fully tested, and might reduce EUR-Lex stability. Don't forget to give your",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-12T02:59:24.817966+00:00",
+      "title": "Redirecting To ECAS",
+      "url": "https://eur-lex.europa.eu/protected/homepage.html?url=%2Flegal-content%2FEN%2FRSS%2F%3Furi%3DOJ%253AL",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "Javascript should be enabled for this site. This document you requested requires ECAS authentication. You may authenticate to access this document by clicking \"Proceed\" below. References • Source — 12 Dec 2026 — https://eur-lex.europa.eu/protected/homepage.html?url=%2Flegal-content%2FEN%2FRSS%2F%3Furi%3DOJ%253AL",
+      "amounts": []
+    },
     {
       "date": "2026-12-11T18:45:19.672999+00:00",
       "title": "CONSIL:ST_17033_2026_INIT: REPORT FROM THE COMMISSION TO THE COUNCIL AND THE EUROPEAN PARLIAMENT on the indicative projections of the annual consumption of critical raw materials in 2030, 2040 and 2050, and indicative benchmarks for extraction and processing per strategic raw material for 2030 pursuant to Article 44(1) of the Critical Raw Materials Act",
@@ -7046,227 +7395,6 @@
       "tech_area": [],
       "stage": "NA",
       "short": "Javascript should be enabled for this site. This document you requested requires ECAS authentication. You may authenticate to access this document by clicking \"Proceed\" below. References • Source — 05 Dec 2026 — https://eur-lex.europa.eu/protected/homepage.html?url=%2Flegal-content%2FEN%2FRSS%2F%3Furi%3DOJ%253AL",
-      "amounts": []
-    },
-    {
-      "date": "2026-12-05T00:00:00+00:00",
-      "title": "Main Refinancing Operation - Allotment",
-      "url": "https://www.ecb.europa.eu/mopo/implement/omo/html/20260041.en.html",
-      "doc_type": "Blog/News",
-      "programme": [
-        "Other/NA"
-      ],
-      "tech_area": [],
-      "stage": "NA",
-      "short": "References • Source — 05 Dec 2026 — https://www.ecb.europa.eu/mopo/implement/omo/html/20260041.en.html",
-      "amounts": [
-        {
-          "amount": 2.0,
-          "currency": "EUR"
-        },
-        {
-          "amount": 150.0,
-          "currency": "EUR"
-        },
-        {
-          "amount": 2.0,
-          "currency": "EUR"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-05T00:00:00+00:00",
-      "title": "Main Refinancing Operation - Allotment",
-      "url": "https://www.ecb.europa.eu/mopo/implement/omo/html/20260041.en.html",
-      "doc_type": "Blog/News",
-      "programme": [
-        "Other/NA"
-      ],
-      "tech_area": [],
-      "stage": "NA",
-      "short": "References • Source — 05 Dec 2026 — https://www.ecb.europa.eu/mopo/implement/omo/html/20260041.en.html",
-      "amounts": [
-        {
-          "amount": 2.0,
-          "currency": "EUR"
-        },
-        {
-          "amount": 150.0,
-          "currency": "EUR"
-        },
-        {
-          "amount": 2.0,
-          "currency": "EUR"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-04T22:00:00+00:00",
-      "title": "OJ:C_202602135: Prior notification of a concentration (Case M.12280 – PENINSULA / ITOCHU / JV) – Candidate case for simplified procedure",
-      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=OJ:C_202602135",
-      "doc_type": "Blog/News",
-      "programme": [
-        "Other/NA"
-      ],
-      "tech_area": [],
-      "stage": "NA",
-      "short": "## EU competition watch: a “candidate” simplified merger case in defence-adjacent industrial supply chains (OJ:C_202602135) **What happened?** The Official Journal has published a notice titled **“Prior notification of a concentration (Case M.12280 – PENINSULA / ITOCHU / JV) – Candidate",
-      "amounts": []
-    },
-    {
-      "date": "2026-12-04T22:00:00+00:00",
-      "title": "CELEX:62026CN0061: Case C-61/26 P: Appeal brought on 5 February 2026 by MeSoFa Vermögensverwaltungs AG, in liquidation, against the judgment of the General Court (Seventh Chamber) delivered on 26 November 2025 in Case T-523/22, MeSoFa v Commission and SRB",
-      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:62026CN0061",
-      "doc_type": "Blog/News",
-      "programme": [
-        "Other/NA"
-      ],
-      "tech_area": [],
-      "stage": "NA",
-      "short": "CELEX:62026CN0061: Case C-61/26 P: Appeal brought on 5 February 2026 by MeSoFa Vermögensverwaltungs AG, in liquidation, against the judgment of the General Court (Seventh Chamber) delivered on 26 November 2025 in Case T-523/22, MeSoFa v Commission and SRB",
-      "amounts": []
-    },
-    {
-      "date": "2026-12-04T22:00:00+00:00",
-      "title": "CELEX:62026TN0106: Case T-106/26: Action brought on 12 February 2026 – Goetz v Council",
-      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:62026TN0106",
-      "doc_type": "Blog/News",
-      "programme": [
-        "Other/NA"
-      ],
-      "tech_area": [],
-      "stage": "NA",
-      "short": "## Goetz v Council (T-106/26): a reminder that “innovation and defence” still run on legal plumbing **What happened and why it matters** The latest item on the EU’s legal dashboard is **Case T-106/26: Goetz v Council**, an action brought on",
-      "amounts": []
-    },
-    {
-      "date": "2026-12-04T22:00:00+00:00",
-      "title": "CELEX:62026CN0039: Case C-39/26 P: Appeal brought on 27 January 2026 by Nagila Warburg against the judgment of the General Court (Fourth Chamber, sitting with five Judges) delivered on 19 November 2025 in Case T-366/23, YH v ECB",
-      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:62026CN0039",
-      "doc_type": "Blog/News",
-      "programme": [
-        "Other/NA"
-      ],
-      "tech_area": [],
-      "stage": "NA",
-      "short": "CELEX:62026CN0039: Case C-39/26 P: Appeal brought on 27 January 2026 by Nagila Warburg against the judgment of the General Court (Fourth Chamber, sitting with five Judges) delivered on 19 November 2025 in Case T-366/23, YH v ECB",
-      "amounts": []
-    },
-    {
-      "date": "2026-12-04T22:00:00+00:00",
-      "title": "CELEX:62026CN0062: Case C-62/26 P: Appeal brought on 5 February 2026 by MeSoFa Vermögensverwaltungs AG, in liquidation, against the judgment of the General Court (Seventh Chamber) delivered on 26 November 2025 in Case T-524/22, MeSoFa v Commission and SRB",
-      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:62026CN0062",
-      "doc_type": "Blog/News",
-      "programme": [
-        "Other/NA"
-      ],
-      "tech_area": [],
-      "stage": "NA",
-      "short": "## CELEX Case C-62/26 P: what an SRB-related appeal could mean for EU capital markets (and why it matters) **What happened?** The Court of Justice of the European Union (CJEU) has registered an **appeal (Case C‑62/26 P)** brought on **5",
-      "amounts": []
-    },
-    {
-      "date": "2026-12-04T22:00:00+00:00",
-      "title": "CELEX:62024CA0471: Case C-471/24, PKO BP (Critical benchmark): Judgment of the Court (Third Chamber) of 12 February 2026 (request for a preliminary ruling from the Sąd Okręgowy w Częstochowie – Poland) – J.J. v PKO BP S.A. (Reference for a preliminary ruling – Unfair terms in consumer contracts – Directive 93/13/EEC – Credit agreement – Variable-rate mortgage loan agreement – Contractual term providing for the determination of the interest rate on the basis of a benchmark within the meaning of Regulation (EU) 2016/1011 – Article 1(2) of Directive 93/13 – Contractual term reflecting mandatory statutory or regulatory provisions – Article 4(2) of Directive 93/13 – Concept of definition of the main subject matter of the contract – Requirement of transparency – Article 3(1) of Directive 93/13 – Unfairness)",
-      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:62024CA0471",
-      "doc_type": "Blog/News",
-      "programme": [
-        "Other/NA"
-      ],
-      "tech_area": [],
-      "stage": "NA",
-      "short": "CELEX:62024CA0471: Case C-471/24, PKO BP (Critical benchmark): Judgment of the Court (Third Chamber) of 12 February 2026 (request for a preliminary ruling from the Sąd Okręgowy w Częstochowie – Poland) – J.J. v PKO BP S.A. (Reference for a preliminary",
-      "amounts": []
-    },
-    {
-      "date": "2026-12-04T22:00:00+00:00",
-      "title": "CELEX:62026CN0061: Case C-61/26 P: Appeal brought on 5 February 2026 by MeSoFa Vermögensverwaltungs AG, in liquidation, against the judgment of the General Court (Seventh Chamber) delivered on 26 November 2025 in Case T-523/22, MeSoFa v Commission and SRB",
-      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:62026CN0061",
-      "doc_type": "Blog/News",
-      "programme": [
-        "Other/NA"
-      ],
-      "tech_area": [],
-      "stage": "NA",
-      "short": "CELEX:62026CN0061: Case C-61/26 P: Appeal brought on 5 February 2026 by MeSoFa Vermögensverwaltungs AG, in liquidation, against the judgment of the General Court (Seventh Chamber) delivered on 26 November 2025 in Case T-523/22, MeSoFa v Commission and SRB",
-      "amounts": []
-    },
-    {
-      "date": "2026-12-04T22:00:00+00:00",
-      "title": "CELEX:52026M12280: Prior notification of a concentration (Case M.12280 – PENINSULA / ITOCHU / JV) – Candidate case for simplified procedure",
-      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:52026M12280",
-      "doc_type": "Blog/News",
-      "programme": [
-        "Other/NA"
-      ],
-      "tech_area": [],
-      "stage": "NA",
-      "short": "CELEX:52026M12280: Prior notification of a concentration (Case M.12280 – PENINSULA / ITOCHU / JV) – Candidate case for simplified procedure",
-      "amounts": []
-    },
-    {
-      "date": "2026-12-04T22:00:00+00:00",
-      "title": "CELEX:62026TN0151: Case T-151/26: Action brought on 1 March 2026 – NM v EIB",
-      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:62026TN0151",
-      "doc_type": "Blog/News",
-      "programme": [
-        "Other/NA"
-      ],
-      "tech_area": [],
-      "stage": "NA",
-      "short": "## NM v EIB (Case T-151/26): what it is, and why it matters for EU innovation finance If you track EU innovation and defence finance, you’ll know the ecosystem runs on more than programmes and press releases: it also runs",
-      "amounts": []
-    },
-    {
-      "date": "2026-12-04T22:00:00+00:00",
-      "title": "CELEX:62026TN0106: Case T-106/26: Action brought on 12 February 2026 – Goetz v Council",
-      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:62026TN0106",
-      "doc_type": "Blog/News",
-      "programme": [
-        "Other/NA"
-      ],
-      "tech_area": [],
-      "stage": "NA",
-      "short": "CELEX:62026TN0106: Case T-106/26: Action brought on 12 February 2026 – Goetz v Council",
-      "amounts": []
-    },
-    {
-      "date": "2026-12-04T22:00:00+00:00",
-      "title": "CELEX:62026CN0039: Case C-39/26 P: Appeal brought on 27 January 2026 by Nagila Warburg against the judgment of the General Court (Fourth Chamber, sitting with five Judges) delivered on 19 November 2025 in Case T-366/23, YH v ECB",
-      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:62026CN0039",
-      "doc_type": "Blog/News",
-      "programme": [
-        "Other/NA"
-      ],
-      "tech_area": [],
-      "stage": "NA",
-      "short": "CELEX:62026CN0039: Case C-39/26 P: Appeal brought on 27 January 2026 by Nagila Warburg against the judgment of the General Court (Fourth Chamber, sitting with five Judges) delivered on 19 November 2025 in Case T-366/23, YH v ECB",
-      "amounts": []
-    },
-    {
-      "date": "2026-12-04T22:00:00+00:00",
-      "title": "CELEX:62026CN0062: Case C-62/26 P: Appeal brought on 5 February 2026 by MeSoFa Vermögensverwaltungs AG, in liquidation, against the judgment of the General Court (Seventh Chamber) delivered on 26 November 2025 in Case T-524/22, MeSoFa v Commission and SRB",
-      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:62026CN0062",
-      "doc_type": "Blog/News",
-      "programme": [
-        "Other/NA"
-      ],
-      "tech_area": [],
-      "stage": "NA",
-      "short": "## CELEX: Case C‑62/26 P — MeSoFa v Commission and SRB: what the appeal signals for EU capital markets risk, not just one firm **What happened (and why it matters)** A new procedural chapter has opened in **Case C‑62/26 P**:",
-      "amounts": []
-    },
-    {
-      "date": "2026-12-04T22:00:00+00:00",
-      "title": "CELEX:62024CA0471: Case C-471/24, PKO BP (Critical benchmark): Judgment of the Court (Third Chamber) of 12 February 2026 (request for a preliminary ruling from the Sąd Okręgowy w Częstochowie – Poland) – J.J. v PKO BP S.A. (Reference for a preliminary ruling – Unfair terms in consumer contracts – Directive 93/13/EEC – Credit agreement – Variable-rate mortgage loan agreement – Contractual term providing for the determination of the interest rate on the basis of a benchmark within the meaning of Regulation (EU) 2016/1011 – Article 1(2) of Directive 93/13 – Contractual term reflecting mandatory statutory or regulatory provisions – Article 4(2) of Directive 93/13 – Concept of definition of the main subject matter of the contract – Requirement of transparency – Article 3(1) of Directive 93/13 – Unfairness)",
-      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:62024CA0471",
-      "doc_type": "Blog/News",
-      "programme": [
-        "Other/NA"
-      ],
-      "tech_area": [],
-      "stage": "NA",
-      "short": "CELEX:62024CA0471: Case C-471/24, PKO BP (Critical benchmark): Judgment of the Court (Third Chamber) of 12 February 2026 (request for a preliminary ruling from the Sąd Okręgowy w Częstochowie – Poland) – J.J. v PKO BP S.A. (Reference for a preliminary",
       "amounts": []
     }
   ]
