@@ -9,7 +9,6 @@
   "key_points": [
     "CONSIL:ST 6497 2026 INIT: Proposal for a REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL on the acceleration of permit-granting fo…",
     "CONSIL:ST 10572 2026 INIT: Proposal for a DIRECTIVE OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL amending Directives 2009/43/EC and 2009/8…",
-    "Judgment of the General Court (Third Chamber) of 10 June 2026 (Extracts): IQ v European Defence Agency: Civil service – Members of the temp…",
     "Judgment of the General Court (Third Chamber) of 10 June 2026 (Extracts): IQ v European Defence Agency: Civil service – Members of the temp…"
   ],
   "sections": [
@@ -44,8 +43,23 @@
     {
       "id": "rep-2026-12-12-8175c4932f800480",
       "title": "Daily Digest — 2026-12-12",
-      "summary": "_Items in last 24h: 68_ 1. European Economic and Social Committee Bron: eur-lex.europa.eu · Datum: 2026-12-12T03:00:20.028764+00:00 Programma: Other/NA Tech: Cybersecurity Do you want to help improving EUR-Lex ? This is a list of experimental features that you can enable. These features are still under development; they are not fully tested, and might reduce EUR-Lex stability. Don't forget to give your feedback! This document is an excerpt from the EUR-Lex website EU law EU case-law Official Journal National law a…",
+      "summary": "_Items in last 24h: 114_ 1. Why implement ELI? Bron: eur-lex.europa.eu · Datum: 2026-12-12T17:25:55.985773+00:00 Programma: Other/NA",
       "url": "https://github.com/DanielTNL/EURLex/blob/main/reports/daily/2026-12-12.md",
+      "kind": "report",
+      "source": "EURLex reports",
+      "date": "2026-12-12",
+      "categories": [
+        "daily"
+      ],
+      "tags": [
+        "daily"
+      ]
+    },
+    {
+      "id": "rep-2026-12-12-dfb809f8d2e1da8c",
+      "title": "EUR-Lex Daily Digest — 2026-12-12",
+      "summary": "Proposal for a REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL amending Regulation (EU) 2019/2088 on sustainability-related disclosures in the financial services sector (SFDR), Regulation (EU) No 1286/2014 on key information documents for packaged retail and insurance-based investment products (PRIIPs) and repealing Commission Delegated Regulation (EU) 2022/1288 - Confirmation of the final compromise text with a view to agreement; Proposal for a REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL ame…",
+      "url": "https://github.com/DanielTNL/EURLex/blob/main/reports/2026-12-12.md",
       "kind": "report",
       "source": "EURLex reports",
       "date": "2026-12-12",
@@ -68,10 +82,10 @@
         "Defence & Security"
       ],
       "tags": [
-        "law",
+        "EUR-Lex",
         "Defence & Security",
         "EU",
-        "EUR-Lex"
+        "law"
       ]
     },
     {
@@ -86,10 +100,10 @@
         "Defence & Security"
       ],
       "tags": [
-        "law",
+        "EUR-Lex",
         "Defence & Security",
         "EU",
-        "EUR-Lex"
+        "law"
       ]
     },
     {
@@ -104,12 +118,14 @@
         "Defence & Security"
       ],
       "tags": [
-        "law",
+        "EUR-Lex",
         "Defence & Security",
         "EU",
-        "EUR-Lex"
+        "law"
       ]
-    },
+    }
+  ],
+  "related_documents": [
     {
       "id": "15e7bade44129261",
       "title": "Judgment of the General Court (Third Chamber) of 10 June 2026 (Extracts): IQ v European Defence Agency: Civil service – Members of the temporary staff – EDA staff – Refusal of the request to initiate an invalidity procedure – Article 77 of the EDA Staff Regulations – Abuse of rights – Error of assessment: Case T-204/25.",
@@ -122,14 +138,12 @@
         "Defence & Security"
       ],
       "tags": [
-        "law",
+        "EUR-Lex",
         "Defence & Security",
         "EU",
-        "EUR-Lex"
+        "law"
       ]
-    }
-  ],
-  "related_documents": [
+    },
     {
       "id": "96939d592604ab94",
       "title": "COMMUNICATION FROM THE COMMISSION TO THE EUROPEAN PARLIAMENT, THE COUNCIL, THE EUROPEAN ECONOMIC AND SOCIAL COMMITTEE AND THE COMMITTEE OF THE REGIONS RESourceEU Action Plan Accelerating our critical raw materials strategy to adapt to a new reality",
@@ -142,10 +156,10 @@
         "De-risking & Investment"
       ],
       "tags": [
-        "law",
-        "EU",
+        "EUR-Lex",
         "De-risking & Investment",
-        "EUR-Lex"
+        "EU",
+        "law"
       ]
     },
     {
@@ -160,10 +174,10 @@
         "De-risking & Investment"
       ],
       "tags": [
-        "law",
-        "EU",
+        "EUR-Lex",
         "De-risking & Investment",
-        "EUR-Lex"
+        "EU",
+        "law"
       ]
     },
     {
@@ -178,10 +192,10 @@
         "De-risking & Investment"
       ],
       "tags": [
-        "law",
-        "EU",
+        "EUR-Lex",
         "De-risking & Investment",
-        "EUR-Lex"
+        "EU",
+        "law"
       ]
     },
     {
@@ -196,10 +210,10 @@
         "De-risking & Investment"
       ],
       "tags": [
-        "law",
-        "EU",
+        "EUR-Lex",
         "De-risking & Investment",
-        "EUR-Lex"
+        "EU",
+        "law"
       ]
     },
     {
@@ -214,28 +228,10 @@
         "De-risking & Investment"
       ],
       "tags": [
-        "law",
-        "EU",
+        "EUR-Lex",
         "De-risking & Investment",
-        "EUR-Lex"
-      ]
-    },
-    {
-      "id": "ffba2e3d2b094c79",
-      "title": "COMMISSION STAFF WORKING DOCUMENT Accompanying the document COMMUNICATION FROM THE COMMISSION TO THE EUROPEAN PARLIAMENT, THE COUNCIL, THE EUROPEAN CENTRAL BANK, THE EUROPEAN ECONOMIC AND SOCIAL COMMITEE AND THE COMMITTEE OF THE REGIONS Competitiveness of the Banking Sector and the Single Market in Banking",
-      "summary": "",
-      "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:52026SC0615",
-      "kind": "post",
-      "source": "EUR-Lex",
-      "date": "2026-12-12",
-      "categories": [
-        "Other"
-      ],
-      "tags": [
-        "law",
         "EU",
-        "Other",
-        "EUR-Lex"
+        "law"
       ]
     }
   ],
