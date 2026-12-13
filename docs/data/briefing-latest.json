@@ -6,7 +6,6 @@
   "summary": "European Economic and Social Committee: Do you want to help improving EUR-Lex ? This is a list of experimental features that you can enable. These features are still under development; they are not fully tested, and might reduce EUR-Lex stability. Don't forge… Court of Auditors: Do you want to help improving EUR-Lex ? This is a list of experimental features that you can enable. These features are still under development; they are not fully tested, and might reduce EUR-Lex stability. Don't forge… European Central Bank: Do you want to help improving EUR-Lex ? This is a list of experimental features that you can enable. These features are still under development; they are not fully tested, and might reduce EUR-Lex stability. Don't forge… Court of Justi…",
   "key_points": [
     "Please note that opinions issued during the EU legislative process are not part",
-    "Please note that opinions issued during the EU legislative process are not part",
     "Please note that opinions issued during the EU legislative process are not part"
   ],
   "sections": [
@@ -34,7 +33,7 @@
     {
       "id": "rep-2026-12-13-755c59977550cce9",
       "title": "Daily Digest — 2026-12-13",
-      "summary": "_Items in last 24h: 98_ 1. European Economic and Social Committee Bron: eur-lex.europa.eu · Datum: 2026-12-13T01:42:53.048834+00:00 Programma: Other/NA Tech: Cybersecurity Do you want to help improving EUR-Lex ? This is a list of experimental features that you can enable. These features are still under development; they are not fully tested, and might reduce EUR-Lex stability. Don't forget to give your feedback! This document is an excerpt from the EUR-Lex website EU law EU case-law Official Journal National law a…",
+      "summary": "_Items in last 24h: 72_ 1. European Economic and Social Committee Bron: eur-lex.europa.eu · Datum: 2026-12-13T01:42:53.048834+00:00 Programma: Other/NA Tech: Cybersecurity Do you want to help improving EUR-Lex ? This is a list of experimental features that you can enable. These features are still under development; they are not fully tested, and might reduce EUR-Lex stability. Don't forget to give your feedback! This document is an excerpt from the EUR-Lex website EU law EU case-law Official Journal National law a…",
       "url": "https://github.com/DanielTNL/EURLex/blob/main/reports/daily/2026-12-13.md",
       "kind": "report",
       "source": "EURLex reports",
@@ -165,24 +164,6 @@
       ]
     },
     {
-      "id": "6cd079f78d8f9de2",
-      "title": "Judgment of the General Court (Eighth Chamber) of 25 November 2026: International and European Public Services Organisation (IPSO) v European Central Bank: Access to documents – Decision 2004/258/EC – Documents related t",
-      "summary": "Judgment of the General Court (Eighth Chamber) of 25 November 2026.#International and European Public Services Organisation (IPSO) v European Central Bank.#Access to documents – Decision 2004/258/EC – Documents related to the consultation on the amendment of…",
-      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:62025TJ0004",
-      "kind": "post",
-      "source": "EUR-Lex",
-      "date": "2026-12-13",
-      "categories": [
-        "Other"
-      ],
-      "tags": [
-        "EUR-Lex",
-        "EU",
-        "Other",
-        "law"
-      ]
-    },
-    {
       "id": "ffba2e3d2b094c79",
       "title": "COMMISSION STAFF WORKING DOCUMENT Accompanying the document COMMUNICATION FROM THE COMMISSION TO THE EUROPEAN PARLIAMENT, THE COUNCIL, THE EUROPEAN CENTRAL BANK, THE EUROPEAN ECONOMIC AND SOCIAL COMMITEE AND THE COMMITTEE OF THE REGIONS Competitiveness of the Banking Sector and the Single Market in Banking",
       "summary": "",
@@ -217,6 +198,24 @@
         "Other",
         "law"
       ]
+    },
+    {
+      "id": "5e009b6ee3db9857",
+      "title": "CONSIL:ST_8216_2026_INIT: OPINION OF THE EUROPEAN CENTRAL BANK of 9 April 2026 on proposals as regards the further development of capital market integration and supervision within the Union (CON/2026/13)",
+      "summary": "",
+      "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CONSIL:ST_8216_2026_INIT",
+      "kind": "post",
+      "source": "EUR-Lex",
+      "date": "2026-12-13",
+      "categories": [
+        "Other"
+      ],
+      "tags": [
+        "EUR-Lex",
+        "EU",
+        "Other",
+        "law"
+      ]
     }
   ],
   "report": {
@@ -225,8 +224,8 @@
     "url": "https://github.com/DanielTNL/EURLex/blob/main/reports/daily/2026-12-13.md"
   },
   "signal_counts": {
-    "posts": 19,
-    "reports": 1,
+    "posts": 17,
+    "reports": 2,
     "digest_items": 26,
     "timeline_events": 26
   }

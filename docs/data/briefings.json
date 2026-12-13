@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T16:48:32.009124+00:00",
+  "generated_at": "2026-12-13T16:58:31.170642+00:00",
   "latest_date": "2026-12-13",
   "items": [
     {
@@ -9,7 +9,6 @@
       "intro": "Sunday 13 December 2026 is led by European Economic and Social Committee. 5 relevant documents are currently attached to this publication window.",
       "summary": "European Economic and Social Committee: Do you want to help improving EUR-Lex ? This is a list of experimental features that you can enable. These features are still under development; they are not fully tested, and might reduce EUR-Lex stability. Don't forge… Court of Auditors: Do you want to help improving EUR-Lex ? This is a list of experimental features that you can enable. These features are still under development; they are not fully tested, and might reduce EUR-Lex stability. Don't forge… European Central Bank: Do you want to help improving EUR-Lex ? This is a list of experimental features that you can enable. These features are still under development; they are not fully tested, and might reduce EUR-Lex stability. Don't forge… Court of Justi…",
       "key_points": [
-        "Please note that opinions issued during the EU legislative process are not part",
         "Please note that opinions issued during the EU legislative process are not part",
         "Please note that opinions issued during the EU legislative process are not part"
       ],
@@ -38,7 +37,7 @@
         {
           "id": "rep-2026-12-13-755c59977550cce9",
           "title": "Daily Digest — 2026-12-13",
-          "summary": "_Items in last 24h: 98_ 1. European Economic and Social Committee Bron: eur-lex.europa.eu · Datum: 2026-12-13T01:42:53.048834+00:00 Programma: Other/NA Tech: Cybersecurity Do you want to help improving EUR-Lex ? This is a list of experimental features that you can enable. These features are still under development; they are not fully tested, and might reduce EUR-Lex stability. Don't forget to give your feedback! This document is an excerpt from the EUR-Lex website EU law EU case-law Official Journal National law a…",
+          "summary": "_Items in last 24h: 72_ 1. European Economic and Social Committee Bron: eur-lex.europa.eu · Datum: 2026-12-13T01:42:53.048834+00:00 Programma: Other/NA Tech: Cybersecurity Do you want to help improving EUR-Lex ? This is a list of experimental features that you can enable. These features are still under development; they are not fully tested, and might reduce EUR-Lex stability. Don't forget to give your feedback! This document is an excerpt from the EUR-Lex website EU law EU case-law Official Journal National law a…",
           "url": "https://github.com/DanielTNL/EURLex/blob/main/reports/daily/2026-12-13.md",
           "kind": "report",
           "source": "EURLex reports",
@@ -169,24 +168,6 @@
           ]
         },
         {
-          "id": "6cd079f78d8f9de2",
-          "title": "Judgment of the General Court (Eighth Chamber) of 25 November 2026: International and European Public Services Organisation (IPSO) v European Central Bank: Access to documents – Decision 2004/258/EC – Documents related t",
-          "summary": "Judgment of the General Court (Eighth Chamber) of 25 November 2026.#International and European Public Services Organisation (IPSO) v European Central Bank.#Access to documents – Decision 2004/258/EC – Documents related to the consultation on the amendment of…",
-          "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:62025TJ0004",
-          "kind": "post",
-          "source": "EUR-Lex",
-          "date": "2026-12-13",
-          "categories": [
-            "Other"
-          ],
-          "tags": [
-            "EUR-Lex",
-            "EU",
-            "Other",
-            "law"
-          ]
-        },
-        {
           "id": "ffba2e3d2b094c79",
           "title": "COMMISSION STAFF WORKING DOCUMENT Accompanying the document COMMUNICATION FROM THE COMMISSION TO THE EUROPEAN PARLIAMENT, THE COUNCIL, THE EUROPEAN CENTRAL BANK, THE EUROPEAN ECONOMIC AND SOCIAL COMMITEE AND THE COMMITTEE OF THE REGIONS Competitiveness of the Banking Sector and the Single Market in Banking",
           "summary": "",
@@ -221,6 +202,24 @@
             "Other",
             "law"
           ]
+        },
+        {
+          "id": "5e009b6ee3db9857",
+          "title": "CONSIL:ST_8216_2026_INIT: OPINION OF THE EUROPEAN CENTRAL BANK of 9 April 2026 on proposals as regards the further development of capital market integration and supervision within the Union (CON/2026/13)",
+          "summary": "",
+          "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CONSIL:ST_8216_2026_INIT",
+          "kind": "post",
+          "source": "EUR-Lex",
+          "date": "2026-12-13",
+          "categories": [
+            "Other"
+          ],
+          "tags": [
+            "EUR-Lex",
+            "EU",
+            "Other",
+            "law"
+          ]
         }
       ],
       "report": {
@@ -229,8 +228,8 @@
         "url": "https://github.com/DanielTNL/EURLex/blob/main/reports/daily/2026-12-13.md"
       },
       "signal_counts": {
-        "posts": 19,
-        "reports": 1,
+        "posts": 17,
+        "reports": 2,
         "digest_items": 26,
         "timeline_events": 26
       }
@@ -342,6 +341,21 @@
       ],
       "related_documents": [
         {
+          "id": "https://eur-lex.europa.eu/eli-register/benefits.html",
+          "title": "Why implement ELI?",
+          "summary": "References • Source — 12 Dec 2026 — https://eur-lex.europa.eu/eli-register/benefits.html",
+          "url": "https://eur-lex.europa.eu/eli-register/benefits.html",
+          "kind": "Blog/News",
+          "source": "eur-lex.europa.eu",
+          "date": "2026-12-12",
+          "categories": [
+            "Other/NA"
+          ],
+          "tags": [
+            "Other/NA"
+          ]
+        },
+        {
           "id": "https://eur-lex.europa.eu/eli-register/background.html",
           "title": "ELI background",
           "summary": "References • Source — 12 Dec 2026 — https://eur-lex.europa.eu/eli-register/background.html",
@@ -415,21 +429,6 @@
           "tags": [
             "Other/NA"
           ]
-        },
-        {
-          "id": "https://eur-lex.europa.eu/collection/n-law/jure.html",
-          "title": "JURE case-law",
-          "summary": "Do you want to help improving EUR-Lex ? This is a list of experimental features that you can enable. These features are still under development; they are not fully tested, and might reduce EUR-Lex stability. Don't forget to give your feedback! This document i…",
-          "url": "https://eur-lex.europa.eu/collection/n-law/jure.html",
-          "kind": "Blog/News",
-          "source": "eur-lex.europa.eu",
-          "date": "2026-12-12",
-          "categories": [
-            "Other/NA"
-          ],
-          "tags": [
-            "Other/NA"
-          ]
         }
       ],
       "report": {
@@ -438,9 +437,9 @@
         "url": "https://github.com/DanielTNL/EURLex/blob/main/reports/daily/2026-12-12.md"
       },
       "signal_counts": {
-        "posts": 0,
+        "posts": 1,
         "reports": 2,
-        "digest_items": 72,
+        "digest_items": 46,
         "timeline_events": 72
       }
     },
@@ -657,15 +656,19 @@
     {
       "date": "2026-12-10",
       "title": "Thursday 10 December 2026",
-      "headline": "Press release - Deal to secure military mobility in the EU",
-      "intro": "Thursday 10 December 2026 is led by Press release - Deal to secure military mobility in the EU. 5 relevant documents are currently attached to this publication window.",
-      "summary": "Press release - Deal to secure military mobility in the EU: MEPs and Council negotiators have agreed on plans to create a new system for the rapid transport of military troops, equipment, and assets across the EU to strengthen defence readiness. Committee on Security and Defence… IMMC:LET/2026/12011: Letter from Frank Elderson, Member of the Executive Board of the European Central Bank (ECB), to Jürgen Ligi, Minister of Finance of Estonia, regarding the non-compliance with the obligation to consult the ECB on a law amending the law on obligations and other related laws (prevention and combating of financial fraud) – provisions postponing the deemed receipt of a payment order in cases of suspected fraud.: IMMC:LET/2026/12011: Letter from Frank Elders…",
+      "headline": "Macroeconomic dialogue with the social partners on 10 December 2026",
+      "intro": "Thursday 10 December 2026 is led by Macroeconomic dialogue with the social partners on 10 December 2026. 5 relevant documents are currently attached to this publication window.",
+      "summary": "Macroeconomic dialogue with the social partners on 10 December 2026: The Council presidency, the European Central Bank, the European Commission met with European social partners on 10 December 2026 to discuss recent developments of the economic situation, as well as a thematic topic chos… Press release - Deal to secure military mobility in the EU: MEPs and Council negotiators have agreed on plans to create a new system for the rapid transport of military troops, equipment, and assets across the EU to strengthen defence readiness. Committee on Security and Defence… IMMC:LET/2026/12011: Letter from Frank Elderson, Member of the Executive Board of the European Central Bank (ECB), to Jürgen Ligi, Minister of Finance of Estonia, regarding the non-complia…",
       "key_points": [
+        "Macroeconomic dialogue with the social partners on 10 December 2026",
         "IMMC:LET/2026/12011: Letter from Frank Elderson, Member of the Executive Board of the European Central Bank (ECB), to Jürgen Ligi, Minister…",
-        "Press release - Deal to secure military mobility in the EU",
-        "CELEX:32011L0061R(05)"
+        "Press release - Deal to secure military mobility in the EU"
       ],
       "sections": [
+        {
+          "title": "Macroeconomic dialogue with the social partners on 10 December 2026",
+          "body": "The Council presidency, the European Central Bank, the European Commission met with European social partners on 10 December 2026 to discuss recent developments of the economic situation, as well as a thematic topic chosen by the Irish Presidency: “Adapting Eu… Source: Council of the EU, 2026-12-10."
+        },
         {
           "title": "Press release - Deal to secure military mobility in the EU",
           "body": "MEPs and Council negotiators have agreed on plans to create a new system for the rapid transport of military troops, equipment, and assets across the EU to strengthen defence readiness. Committee on Security and Defence Committee on Transport and Tourism Sour… Source: European Parliament, 2026-12-10."
@@ -673,17 +676,14 @@
         {
           "title": "IMMC:LET/2026/12011: Letter from Frank Elderson, Member of the Executive Board of the European Central Bank (ECB), to J…",
           "body": "IMMC:LET/2026/12011: Letter from Frank Elderson, Member of the Executive Board of the European Central Bank (ECB), to Jürgen Ligi, Minister of Finance of Estonia, regarding the no… Source: EUR-Lex, 2026-12-10."
-        },
-        {
-          "title": "CELEX:52026XC04995: Publication of the communication of an approved standard amendment to a product specification of a…",
-          "body": "CELEX:52026XC04995: Publication of the communication of an approved standard amendment to a product specification of a geographical indication in accordance with Article 5(4) of C… Source: Timeline, 2026-12-10."
         }
       ],
       "categories": [
         "Other/NA",
+        "CMU & Financial Markets",
         "Defence & Security",
         "daily",
-        "CMU & Financial Markets"
+        "Other"
       ],
       "important_documents": [
         {
@@ -699,6 +699,23 @@
           ],
           "tags": [
             "daily"
+          ]
+        },
+        {
+          "id": "32cadac333a2336a",
+          "title": "Macroeconomic dialogue with the social partners on 10 December 2026",
+          "summary": "The Council presidency, the European Central Bank, the European Commission met with European social partners on 10 December 2026 to discuss recent developments of the economic situation, as well as a thematic topic chosen by the Irish Presidency: “Adapting Eu…",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/macroeconomic-dialogue-with-the-social-partners-on-10-december-2026/",
+          "kind": "post",
+          "source": "Council of the EU",
+          "date": "2026-12-10",
+          "categories": [
+            "Other"
+          ],
+          "tags": [
+            "EU",
+            "Council",
+            "Other"
           ]
         },
         {
@@ -731,8 +748,8 @@
             "Defence & Security"
           ],
           "tags": [
-            "Defence & Security",
             "EU",
+            "Defence & Security",
             "Parliament"
           ]
         },
@@ -750,24 +767,27 @@
           "tags": [
             "Other/NA"
           ]
-        },
-        {
-          "id": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:52026XC04995",
-          "title": "CELEX:52026XC04995: Publication of the communication of an approved standard amendment to a product specification of a geographical indication in accordance with Article 5(4) of Commission Delegated Regulation (EU) 2025/27",
-          "summary": "",
-          "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:52026XC04995",
-          "kind": "Blog/News",
-          "source": "Timeline",
-          "date": "2026-12-10",
-          "categories": [
-            "Other/NA"
-          ],
-          "tags": [
-            "Other/NA"
-          ]
         }
       ],
       "related_documents": [
+        {
+          "id": "e7c3db6b4d1cfcb8",
+          "title": "IMMC:LET/2026/12011: Letter from Frank Elderson, Member of the Executive Board of the European Central Bank (ECB), to Jürgen Ligi, Minister of Finance of Estonia, regarding the non-compliance with the obligation to consult the ECB on a law amending the law on obligations and other related laws (prevention and combating of financial fraud) – provisions postponing the deemed receipt of a payment order in cases of suspected fraud.",
+          "summary": "",
+          "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=IMMC:LET/2026/12011",
+          "kind": "post",
+          "source": "EUR-Lex",
+          "date": "2026-12-10",
+          "categories": [
+            "CMU & Financial Markets"
+          ],
+          "tags": [
+            "EU",
+            "CMU & Financial Markets",
+            "EUR-Lex",
+            "law"
+          ]
+        },
         {
           "id": "dfc4808bf7124467",
           "title": "Press release - Deal to secure military mobility in the EU",
@@ -780,8 +800,8 @@
             "Defence & Security"
           ],
           "tags": [
-            "Defence & Security",
             "EU",
+            "Defence & Security",
             "Parliament"
           ]
         },
@@ -844,21 +864,6 @@
           "tags": [
             "Other/NA"
           ]
-        },
-        {
-          "id": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:02011L0016-20300101",
-          "title": "CELEX:02011L0016-20300101: Council Directive 2011/16/EU of 15 February 2011 on administrative cooperation in the field of taxation and repealing Directive 77/799/EEC",
-          "summary": "",
-          "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:02011L0016-20300101",
-          "kind": "Blog/News",
-          "source": "Timeline",
-          "date": "2026-12-10",
-          "categories": [
-            "Other/NA"
-          ],
-          "tags": [
-            "Other/NA"
-          ]
         }
       ],
       "report": {
@@ -867,7 +872,7 @@
         "url": "https://github.com/DanielTNL/EURLex/blob/main/reports/daily/2026-12-10.md"
       },
       "signal_counts": {
-        "posts": 2,
+        "posts": 3,
         "reports": 2,
         "digest_items": 0,
         "timeline_events": 84
@@ -947,8 +952,8 @@
             "CMU & Financial Markets"
           ],
           "tags": [
-            "EBA",
             "EU",
+            "EBA",
             "regulation",
             "CMU & Financial Markets"
           ]
@@ -998,8 +1003,8 @@
             "CMU & Financial Markets"
           ],
           "tags": [
-            "EBA",
             "EU",
+            "EBA",
             "regulation",
             "CMU & Financial Markets"
           ]
@@ -1987,8 +1992,8 @@
             "CMU & Financial Markets"
           ],
           "tags": [
-            "external",
-            "CMU & Financial Markets"
+            "CMU & Financial Markets",
+            "external"
           ]
         }
       ],
