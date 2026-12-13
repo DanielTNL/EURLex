@@ -1,42 +1,44 @@
 {
-  "date": "2026-12-12",
-  "title": "Saturday 12 December 2026",
-  "headline": "Statistics",
-  "intro": "Saturday 12 December 2026 is led by Statistics. 5 relevant documents are currently attached to this publication window.",
-  "summary": "Statistics: Do you want to help improving EUR-Lex ? This is a list of experimental features that you can enable. These features are still under development; they are not fully tested, and might reduce EUR-Lex stability. Don't forge… Why implement ELI?: Why implement ELI? ELI background: ELI background What is ELI?: What is ELI?",
+  "date": "2026-12-13",
+  "title": "Sunday 13 December 2026",
+  "headline": "European Economic and Social Committee",
+  "intro": "Sunday 13 December 2026 is led by European Economic and Social Committee. 5 relevant documents are currently attached to this publication window.",
+  "summary": "European Economic and Social Committee: Do you want to help improving EUR-Lex ? This is a list of experimental features that you can enable. These features are still under development; they are not fully tested, and might reduce EUR-Lex stability. Don't forge… Court of Auditors: Do you want to help improving EUR-Lex ? This is a list of experimental features that you can enable. These features are still under development; they are not fully tested, and might reduce EUR-Lex stability. Don't forge… European Central Bank: Do you want to help improving EUR-Lex ? This is a list of experimental features that you can enable. These features are still under development; they are not fully tested, and might reduce EUR-Lex stability. Don't forge… Court of Justi…",
   "key_points": [
+    "Please note that opinions issued during the EU legislative process are not part",
     "Please note that opinions issued during the EU legislative process are not part",
     "Please note that opinions issued during the EU legislative process are not part"
   ],
   "sections": [
     {
-      "title": "Statistics",
-      "body": "Do you want to help improving EUR-Lex ? This is a list of experimental features that you can enable. These features are still under development; they are not fully tested, and might reduce EUR-Lex stability. Don't forget to give your feedback! This document i… Source: eur-lex.europa.eu, 2026-12-12."
+      "title": "European Economic and Social Committee",
+      "body": "Do you want to help improving EUR-Lex ? This is a list of experimental features that you can enable. These features are still under development; they are not fully tested, and might reduce EUR-Lex stability. Don't forget to give your feedback! This document i… Source: eur-lex.europa.eu, 2026-12-13."
     },
     {
-      "title": "Why implement ELI?",
-      "body": "Why implement ELI? Source: eur-lex.europa.eu, 2026-12-12."
+      "title": "Court of Auditors",
+      "body": "Do you want to help improving EUR-Lex ? This is a list of experimental features that you can enable. These features are still under development; they are not fully tested, and might reduce EUR-Lex stability. Don't forget to give your feedback! This document i… Source: eur-lex.europa.eu, 2026-12-13."
     },
     {
-      "title": "ELI background",
-      "body": "ELI background Source: eur-lex.europa.eu, 2026-12-12."
+      "title": "European Central Bank",
+      "body": "Do you want to help improving EUR-Lex ? This is a list of experimental features that you can enable. These features are still under development; they are not fully tested, and might reduce EUR-Lex stability. Don't forget to give your feedback! This document i… Source: eur-lex.europa.eu, 2026-12-13."
     }
   ],
   "categories": [
     "Other/NA",
     "Defence & Security",
     "De-risking & Investment",
-    "daily"
+    "daily",
+    "Cybersecurity"
   ],
   "important_documents": [
     {
-      "id": "rep-2026-12-12-8175c4932f800480",
-      "title": "Daily Digest — 2026-12-12",
-      "summary": "_Items in last 24h: 114_ 1. Why implement ELI? Bron: eur-lex.europa.eu · Datum: 2026-12-12T17:25:55.985773+00:00 Programma: Other/NA",
-      "url": "https://github.com/DanielTNL/EURLex/blob/main/reports/daily/2026-12-12.md",
+      "id": "rep-2026-12-13-755c59977550cce9",
+      "title": "Daily Digest — 2026-12-13",
+      "summary": "_Items in last 24h: 98_ 1. European Economic and Social Committee Bron: eur-lex.europa.eu · Datum: 2026-12-13T01:42:53.048834+00:00 Programma: Other/NA Tech: Cybersecurity Do you want to help improving EUR-Lex ? This is a list of experimental features that you can enable. These features are still under development; they are not fully tested, and might reduce EUR-Lex stability. Don't forget to give your feedback! This document is an excerpt from the EUR-Lex website EU law EU case-law Official Journal National law a…",
+      "url": "https://github.com/DanielTNL/EURLex/blob/main/reports/daily/2026-12-13.md",
       "kind": "report",
       "source": "EURLex reports",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "categories": [
         "daily"
       ],
@@ -45,58 +47,60 @@
       ]
     },
     {
-      "id": "https://eur-lex.europa.eu/eli-register/benefits.html",
-      "title": "Why implement ELI?",
-      "summary": "References • Source — 12 Dec 2026 — https://eur-lex.europa.eu/eli-register/benefits.html",
-      "url": "https://eur-lex.europa.eu/eli-register/benefits.html",
-      "kind": "Blog/News",
-      "source": "eur-lex.europa.eu",
-      "date": "2026-12-12",
-      "categories": [
-        "Other/NA"
-      ],
-      "tags": [
-        "Other/NA"
-      ]
-    },
-    {
-      "id": "https://eur-lex.europa.eu/eli-register/background.html",
-      "title": "ELI background",
-      "summary": "References • Source — 12 Dec 2026 — https://eur-lex.europa.eu/eli-register/background.html",
-      "url": "https://eur-lex.europa.eu/eli-register/background.html",
-      "kind": "Blog/News",
-      "source": "eur-lex.europa.eu",
-      "date": "2026-12-12",
-      "categories": [
-        "Other/NA"
-      ],
-      "tags": [
-        "Other/NA"
-      ]
-    },
-    {
-      "id": "https://eur-lex.europa.eu/eli-register/what_is_eli.html",
-      "title": "What is ELI?",
-      "summary": "References • Source — 12 Dec 2026 — https://eur-lex.europa.eu/eli-register/what_is_eli.html",
-      "url": "https://eur-lex.europa.eu/eli-register/what_is_eli.html",
-      "kind": "Blog/News",
-      "source": "eur-lex.europa.eu",
-      "date": "2026-12-12",
-      "categories": [
-        "Other/NA"
-      ],
-      "tags": [
-        "Other/NA"
-      ]
-    },
-    {
-      "id": "https://eur-lex.europa.eu/statistics/statistics.html",
-      "title": "Statistics",
+      "id": "https://eur-lex.europa.eu/browse/institutions/eco-social.html",
+      "title": "European Economic and Social Committee",
       "summary": "Do you want to help improving EUR-Lex ? This is a list of experimental features that you can enable. These features are still under development; they are not fully tested, and might reduce EUR-Lex stability. Don't forget to give your feedback! This document i…",
-      "url": "https://eur-lex.europa.eu/statistics/statistics.html",
+      "url": "https://eur-lex.europa.eu/browse/institutions/eco-social.html",
       "kind": "Blog/News",
       "source": "eur-lex.europa.eu",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
+      "categories": [
+        "Other/NA",
+        "Cybersecurity"
+      ],
+      "tags": [
+        "Other/NA",
+        "Cybersecurity"
+      ]
+    },
+    {
+      "id": "https://eur-lex.europa.eu/browse/institutions/auditors.html",
+      "title": "Court of Auditors",
+      "summary": "Do you want to help improving EUR-Lex ? This is a list of experimental features that you can enable. These features are still under development; they are not fully tested, and might reduce EUR-Lex stability. Don't forget to give your feedback! This document i…",
+      "url": "https://eur-lex.europa.eu/browse/institutions/auditors.html",
+      "kind": "Blog/News",
+      "source": "eur-lex.europa.eu",
+      "date": "2026-12-13",
+      "categories": [
+        "Other/NA"
+      ],
+      "tags": [
+        "Other/NA"
+      ]
+    },
+    {
+      "id": "https://eur-lex.europa.eu/browse/institutions/bank.html",
+      "title": "European Central Bank",
+      "summary": "Do you want to help improving EUR-Lex ? This is a list of experimental features that you can enable. These features are still under development; they are not fully tested, and might reduce EUR-Lex stability. Don't forget to give your feedback! This document i…",
+      "url": "https://eur-lex.europa.eu/browse/institutions/bank.html",
+      "kind": "Blog/News",
+      "source": "eur-lex.europa.eu",
+      "date": "2026-12-13",
+      "categories": [
+        "Other/NA"
+      ],
+      "tags": [
+        "Other/NA"
+      ]
+    },
+    {
+      "id": "https://eur-lex.europa.eu/browse/institutions/justice.html",
+      "title": "Court of Justice of the European Union",
+      "summary": "Do you want to help improving EUR-Lex ? This is a list of experimental features that you can enable. These features are still under development; they are not fully tested, and might reduce EUR-Lex stability. Don't forget to give your feedback! This document i…",
+      "url": "https://eur-lex.europa.eu/browse/institutions/justice.html",
+      "kind": "Blog/News",
+      "source": "eur-lex.europa.eu",
+      "date": "2026-12-13",
       "categories": [
         "Other/NA"
       ],
@@ -113,15 +117,15 @@
       "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CONSIL:ST_10572_2026_INIT",
       "kind": "post",
       "source": "EUR-Lex",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "categories": [
         "Defence & Security"
       ],
       "tags": [
+        "law",
         "EUR-Lex",
-        "Defence & Security",
         "EU",
-        "law"
+        "Defence & Security"
       ]
     },
     {
@@ -131,15 +135,15 @@
       "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:62025TJ0204_RES",
       "kind": "post",
       "source": "EUR-Lex",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "categories": [
         "Defence & Security"
       ],
       "tags": [
+        "law",
         "EUR-Lex",
-        "Defence & Security",
         "EU",
-        "law"
+        "Defence & Security"
       ]
     },
     {
@@ -149,15 +153,51 @@
       "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:62025TJ0204_EXT",
       "kind": "post",
       "source": "EUR-Lex",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "categories": [
         "Defence & Security"
       ],
       "tags": [
+        "law",
         "EUR-Lex",
-        "Defence & Security",
         "EU",
-        "law"
+        "Defence & Security"
+      ]
+    },
+    {
+      "id": "59399b344889194c",
+      "title": "EUROPEAN COMMISSION",
+      "summary": "Brussels, 9.12.2026 COM(2026) 1185 final 2026/0387(COD) Proposal for a REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL amending Regulation (EU) 2018/858 of the European Parliament and of the Council for the purposes of strengthening the resilience of…",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:52026PC1185",
+      "kind": "post",
+      "source": "EUR-Lex",
+      "date": "2026-12-13",
+      "categories": [
+        "De-risking & Investment"
+      ],
+      "tags": [
+        "law",
+        "EUR-Lex",
+        "EU",
+        "De-risking & Investment"
+      ]
+    },
+    {
+      "id": "2e41f721e3e21884",
+      "title": "REPORT FROM THE COMMISSION TO THE COUNCIL AND THE EUROPEAN PARLIAMENT on the indicative projections of the annual consumption of critical raw materials in 2030, 2040 and 2050, and indicative benchmarks for extraction and",
+      "summary": "REPORT FROM THE COMMISSION TO THE COUNCIL AND THE EUROPEAN PARLIAMENT on the indicative projections of the annual consumption of critical raw materials in 2030, 2040 and 2050, and indicative benchmarks for extraction and processing per strategic raw material…",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CONSIL:ST_17033_2026_INIT",
+      "kind": "post",
+      "source": "EUR-Lex",
+      "date": "2026-12-13",
+      "categories": [
+        "De-risking & Investment"
+      ],
+      "tags": [
+        "law",
+        "EUR-Lex",
+        "EU",
+        "De-risking & Investment"
       ]
     },
     {
@@ -167,63 +207,27 @@
       "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:52025DC0945",
       "kind": "post",
       "source": "EUR-Lex",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "categories": [
         "De-risking & Investment"
       ],
       "tags": [
+        "law",
         "EUR-Lex",
-        "De-risking & Investment",
         "EU",
-        "law"
-      ]
-    },
-    {
-      "id": "83d6af925f4466c8",
-      "title": "PI_COM:Ares(2026)5029796: Legislative proposal for a Regulation of the European Parliament and of the Council establishing the EU Critical Raw Materials Centre",
-      "summary": "",
-      "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=PI_COM:Ares(2026)5029796",
-      "kind": "post",
-      "source": "EUR-Lex",
-      "date": "2026-12-12",
-      "categories": [
         "De-risking & Investment"
-      ],
-      "tags": [
-        "EUR-Lex",
-        "De-risking & Investment",
-        "EU",
-        "law"
-      ]
-    },
-    {
-      "id": "476c04ac522c4c9c",
-      "title": "PI_COM:Ares(2026)5639974: Legislative proposal for a Regulation of the European Parliament and of the Council establishing the EU Critical Raw Materials Centre",
-      "summary": "",
-      "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=PI_COM:Ares(2026)5639974",
-      "kind": "post",
-      "source": "EUR-Lex",
-      "date": "2026-12-12",
-      "categories": [
-        "De-risking & Investment"
-      ],
-      "tags": [
-        "EUR-Lex",
-        "De-risking & Investment",
-        "EU",
-        "law"
       ]
     }
   ],
   "report": {
-    "id": "rep-2026-12-12-8175c4932f800480",
-    "title": "Daily Digest — 2026-12-12",
-    "url": "https://github.com/DanielTNL/EURLex/blob/main/reports/daily/2026-12-12.md"
+    "id": "rep-2026-12-13-755c59977550cce9",
+    "title": "Daily Digest — 2026-12-13",
+    "url": "https://github.com/DanielTNL/EURLex/blob/main/reports/daily/2026-12-13.md"
   },
   "signal_counts": {
     "posts": 21,
-    "reports": 2,
-    "digest_items": 72,
-    "timeline_events": 26
+    "reports": 1,
+    "digest_items": 26,
+    "timeline_events": 0
   }
 }
