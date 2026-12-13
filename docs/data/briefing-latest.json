@@ -26,7 +26,7 @@
   "categories": [
     "Other/NA",
     "Defence & Security",
-    "De-risking & Investment",
+    "Other",
     "daily",
     "Cybersecurity"
   ],
@@ -122,10 +122,10 @@
         "Defence & Security"
       ],
       "tags": [
-        "law",
         "EUR-Lex",
+        "Defence & Security",
         "EU",
-        "Defence & Security"
+        "law"
       ]
     },
     {
@@ -140,10 +140,10 @@
         "Defence & Security"
       ],
       "tags": [
-        "law",
         "EUR-Lex",
+        "Defence & Security",
         "EU",
-        "Defence & Security"
+        "law"
       ]
     },
     {
@@ -158,64 +158,64 @@
         "Defence & Security"
       ],
       "tags": [
-        "law",
         "EUR-Lex",
+        "Defence & Security",
         "EU",
-        "Defence & Security"
+        "law"
       ]
     },
     {
-      "id": "59399b344889194c",
-      "title": "EUROPEAN COMMISSION",
-      "summary": "Brussels, 9.12.2026 COM(2026) 1185 final 2026/0387(COD) Proposal for a REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL amending Regulation (EU) 2018/858 of the European Parliament and of the Council for the purposes of strengthening the resilience of…",
-      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:52026PC1185",
+      "id": "6cd079f78d8f9de2",
+      "title": "Judgment of the General Court (Eighth Chamber) of 25 November 2026: International and European Public Services Organisation (IPSO) v European Central Bank: Access to documents – Decision 2004/258/EC – Documents related t",
+      "summary": "Judgment of the General Court (Eighth Chamber) of 25 November 2026.#International and European Public Services Organisation (IPSO) v European Central Bank.#Access to documents – Decision 2004/258/EC – Documents related to the consultation on the amendment of…",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:62025TJ0004",
       "kind": "post",
       "source": "EUR-Lex",
       "date": "2026-12-13",
       "categories": [
-        "De-risking & Investment"
+        "Other"
       ],
       "tags": [
-        "law",
         "EUR-Lex",
         "EU",
-        "De-risking & Investment"
+        "Other",
+        "law"
       ]
     },
     {
-      "id": "2e41f721e3e21884",
-      "title": "REPORT FROM THE COMMISSION TO THE COUNCIL AND THE EUROPEAN PARLIAMENT on the indicative projections of the annual consumption of critical raw materials in 2030, 2040 and 2050, and indicative benchmarks for extraction and",
-      "summary": "REPORT FROM THE COMMISSION TO THE COUNCIL AND THE EUROPEAN PARLIAMENT on the indicative projections of the annual consumption of critical raw materials in 2030, 2040 and 2050, and indicative benchmarks for extraction and processing per strategic raw material…",
-      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CONSIL:ST_17033_2026_INIT",
-      "kind": "post",
-      "source": "EUR-Lex",
-      "date": "2026-12-13",
-      "categories": [
-        "De-risking & Investment"
-      ],
-      "tags": [
-        "law",
-        "EUR-Lex",
-        "EU",
-        "De-risking & Investment"
-      ]
-    },
-    {
-      "id": "96939d592604ab94",
-      "title": "COMMUNICATION FROM THE COMMISSION TO THE EUROPEAN PARLIAMENT, THE COUNCIL, THE EUROPEAN ECONOMIC AND SOCIAL COMMITTEE AND THE COMMITTEE OF THE REGIONS RESourceEU Action Plan Accelerating our critical raw materials strategy to adapt to a new reality",
+      "id": "ffba2e3d2b094c79",
+      "title": "COMMISSION STAFF WORKING DOCUMENT Accompanying the document COMMUNICATION FROM THE COMMISSION TO THE EUROPEAN PARLIAMENT, THE COUNCIL, THE EUROPEAN CENTRAL BANK, THE EUROPEAN ECONOMIC AND SOCIAL COMMITEE AND THE COMMITTEE OF THE REGIONS Competitiveness of the Banking Sector and the Single Market in Banking",
       "summary": "",
-      "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:52025DC0945",
+      "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:52026SC0615",
       "kind": "post",
       "source": "EUR-Lex",
       "date": "2026-12-13",
       "categories": [
-        "De-risking & Investment"
+        "Other"
       ],
       "tags": [
-        "law",
         "EUR-Lex",
         "EU",
-        "De-risking & Investment"
+        "Other",
+        "law"
+      ]
+    },
+    {
+      "id": "315e07c8cf829d98",
+      "title": "Opinion of the European Central Bank of 12 June 2026 on the stay of foreclosures and the restructuring of loans and guarantees (CON/2026/18)",
+      "summary": "",
+      "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:52026AB0018",
+      "kind": "post",
+      "source": "EUR-Lex",
+      "date": "2026-12-13",
+      "categories": [
+        "Other"
+      ],
+      "tags": [
+        "EUR-Lex",
+        "EU",
+        "Other",
+        "law"
       ]
     }
   ],
@@ -225,9 +225,9 @@
     "url": "https://github.com/DanielTNL/EURLex/blob/main/reports/daily/2026-12-13.md"
   },
   "signal_counts": {
-    "posts": 21,
+    "posts": 19,
     "reports": 1,
     "digest_items": 26,
-    "timeline_events": 0
+    "timeline_events": 26
   }
 }
