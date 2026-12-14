@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T01:32:54.428558+00:00",
+  "generated_at": "2026-12-14T18:09:59.326971+00:00",
   "latest_end_date": "2026-12-14",
   "items": [
     {
@@ -13,7 +13,6 @@
       "key_points": [
         "CONSIL:ST 6497 2026 INIT: Proposal for a REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL on the acceleration of permit-granting fo…",
         "CONSIL:ST 10572 2026 INIT: Proposal for a DIRECTIVE OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL amending Directives 2009/43/EC and 2009/8…",
-        "Judgment of the General Court (Third Chamber) of 10 June 2026 (Extracts): IQ v European Defence Agency: Civil service – Members of the temp…",
         "Judgment of the General Court (Third Chamber) of 10 June 2026 (Extracts): IQ v European Defence Agency: Civil service – Members of the temp…"
       ],
       "sections": [
@@ -40,16 +39,31 @@
         "Cybersecurity",
         "Defence & Security",
         "CMU & Financial Markets",
+        "AI/Autonomy",
         "Other",
-        "De-risking & Investment",
-        "AI/Autonomy"
+        "De-risking & Investment"
       ],
       "important_documents": [
         {
           "id": "rep-2026-12-14-e1ea481285f91a9b",
           "title": "Daily Digest — 2026-12-14",
-          "summary": "_Items in last 24h: 56_ 1. CONSIL:ST_17116_2026_INIT: Proposal for a REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL on the protection of poultry of the species Gallus gallus repealing Council Directives 1999/74/EC and 2007/43/EC Bron: eur-lex.europa.eu · Datum: 2026-12-14T01:30:33.905894+00:00 Programma: Other/NA",
+          "summary": "_Items in last 24h: 80_ 1. CELEX:62025CJ0773: Judgment of the Court (Eighth Chamber) of 10 December 2026.#GL v Zurich Insurance PLC.#Reference for a preliminary ruling – Area of freedom, security and justice – Judicial cooperation in civil matters – Jurisdiction and the recognition and enforcement of judgments in civil and commercial matters – Lugano II Convention – Article 22(5) – Enforcement of judgments – Exclusive jurisdiction of the courts of the State in which the judgment has been or is enforced – Scope – E…",
           "url": "https://github.com/DanielTNL/EURLex/blob/main/reports/daily/2026-12-14.md",
+          "kind": "report",
+          "source": "EURLex reports",
+          "date": "2026-12-14",
+          "categories": [
+            "daily"
+          ],
+          "tags": [
+            "daily"
+          ]
+        },
+        {
+          "id": "rep-2026-12-14-a24c5bcfd8eb4f96",
+          "title": "EUR-Lex Daily Digest — 2026-12-14",
+          "summary": "ECB selects design for new euro banknotes; ECB adopts opinions on appointment of its future President and two Executive Board members; The European Banking Authority (EBA) today published a statement confirming that credit ratings excluding implicit government support, used for exposures to institutions, may be assigned to credit quality steps using the existing mappings.; CELEX:32026D2789: Commission Implementing Decision (EU) 2026/2789 of 11 December 2026 approving derogations from Regulation (EU) 2026/467 of th…",
+          "url": "https://github.com/DanielTNL/EURLex/blob/main/reports/2026-12-14.md",
           "kind": "report",
           "source": "EURLex reports",
           "date": "2026-12-14",
@@ -72,10 +86,10 @@
             "Defence & Security"
           ],
           "tags": [
-            "EU",
-            "law",
             "EUR-Lex",
-            "Defence & Security"
+            "EU",
+            "Defence & Security",
+            "law"
           ]
         },
         {
@@ -90,10 +104,10 @@
             "Defence & Security"
           ],
           "tags": [
-            "EU",
-            "law",
             "EUR-Lex",
-            "Defence & Security"
+            "EU",
+            "Defence & Security",
+            "law"
           ]
         },
         {
@@ -108,12 +122,14 @@
             "Defence & Security"
           ],
           "tags": [
-            "EU",
-            "law",
             "EUR-Lex",
-            "Defence & Security"
+            "EU",
+            "Defence & Security",
+            "law"
           ]
-        },
+        }
+      ],
+      "related_documents": [
         {
           "id": "15e7bade44129261",
           "title": "Judgment of the General Court (Third Chamber) of 10 June 2026 (Extracts): IQ v European Defence Agency: Civil service – Members of the temporary staff – EDA staff – Refusal of the request to initiate an invalidity procedure – Article 77 of the EDA Staff Regulations – Abuse of rights – Error of assessment: Case T-204/25.",
@@ -126,14 +142,12 @@
             "Defence & Security"
           ],
           "tags": [
-            "EU",
-            "law",
             "EUR-Lex",
-            "Defence & Security"
+            "EU",
+            "Defence & Security",
+            "law"
           ]
-        }
-      ],
-      "related_documents": [
+        },
         {
           "id": "ffba2e3d2b094c79",
           "title": "COMMISSION STAFF WORKING DOCUMENT Accompanying the document COMMUNICATION FROM THE COMMISSION TO THE EUROPEAN PARLIAMENT, THE COUNCIL, THE EUROPEAN CENTRAL BANK, THE EUROPEAN ECONOMIC AND SOCIAL COMMITEE AND THE COMMITTEE OF THE REGIONS Competitiveness of the Banking Sector and the Single Market in Banking",
@@ -146,10 +160,10 @@
             "Other"
           ],
           "tags": [
-            "EU",
             "Other",
-            "law",
-            "EUR-Lex"
+            "EUR-Lex",
+            "EU",
+            "law"
           ]
         },
         {
@@ -164,10 +178,10 @@
             "Other"
           ],
           "tags": [
-            "EU",
             "Other",
-            "law",
-            "EUR-Lex"
+            "EUR-Lex",
+            "EU",
+            "law"
           ]
         },
         {
@@ -182,10 +196,10 @@
             "Other"
           ],
           "tags": [
-            "EU",
             "Other",
-            "law",
-            "EUR-Lex"
+            "EUR-Lex",
+            "EU",
+            "law"
           ]
         },
         {
@@ -200,10 +214,10 @@
             "Other"
           ],
           "tags": [
-            "EU",
             "Other",
-            "law",
-            "EUR-Lex"
+            "EUR-Lex",
+            "EU",
+            "law"
           ]
         },
         {
@@ -218,28 +232,10 @@
             "Other"
           ],
           "tags": [
-            "EU",
             "Other",
-            "law",
-            "EUR-Lex"
-          ]
-        },
-        {
-          "id": "96939d592604ab94",
-          "title": "COMMUNICATION FROM THE COMMISSION TO THE EUROPEAN PARLIAMENT, THE COUNCIL, THE EUROPEAN ECONOMIC AND SOCIAL COMMITTEE AND THE COMMITTEE OF THE REGIONS RESourceEU Action Plan Accelerating our critical raw materials strategy to adapt to a new reality",
-          "summary": "",
-          "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:52025DC0945",
-          "kind": "post",
-          "source": "EUR-Lex",
-          "date": "2026-12-14",
-          "categories": [
-            "De-risking & Investment"
-          ],
-          "tags": [
+            "EUR-Lex",
             "EU",
-            "law",
-            "De-risking & Investment",
-            "EUR-Lex"
+            "law"
           ]
         }
       ],
