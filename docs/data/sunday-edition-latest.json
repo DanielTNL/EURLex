@@ -9,7 +9,6 @@
   "key_points": [
     "CONSIL:ST 6497 2026 INIT: Proposal for a REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL on the acceleration of permit-granting fo…",
     "CONSIL:ST 10572 2026 INIT: Proposal for a DIRECTIVE OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL amending Directives 2009/43/EC and 2009/8…",
-    "Judgment of the General Court (Third Chamber) of 10 June 2026 (Extracts): IQ v European Defence Agency: Civil service – Members of the temp…",
     "Judgment of the General Court (Third Chamber) of 10 June 2026 (Extracts): IQ v European Defence Agency: Civil service – Members of the temp…"
   ],
   "sections": [
@@ -32,8 +31,8 @@
   ],
   "categories": [
     "Other/NA",
-    "Cybersecurity",
     "daily",
+    "Cybersecurity",
     "Defence & Security",
     "CMU & Financial Markets",
     "AI/Autonomy",
@@ -44,8 +43,23 @@
     {
       "id": "rep-2026-12-15-77f44a2560066471",
       "title": "Daily Digest — 2026-12-15",
-      "summary": "_Items in last 24h: 74_ 1. CONSIL:ST_17119_2026_INIT: Proposal for a REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL amending Regulation (EU) 2018/858 of the European Parliament and of the Council for the purposes of strengthening the resilience of the internal market against certain risks affecting its economic security Bron: eur-lex.europa.eu · Datum: 2026-12-15T07:13:32.247628+00:00 Programma: Other/NA",
+      "summary": "_Items in last 24h: 80_ 1. CELEX:02022R0126-20270101: Commission Delegated Regulation (EU) 2022/126 of 7 December 2021 supplementing Regulation (EU) 2021/2115 of the European Parliament and of the Council with additional requirements for certain types of intervention specified by Member States in their CAP Strategic Plans for the period 2023 to 2027 under that Regulation as well as rules on the ratio for the good agricultural and environmental condition (GAEC) standard 1 Bron: eur-lex.europa.eu · Datum: 2026-12-15…",
       "url": "https://github.com/DanielTNL/EURLex/blob/main/reports/daily/2026-12-15.md",
+      "kind": "report",
+      "source": "EURLex reports",
+      "date": "2026-12-15",
+      "categories": [
+        "daily"
+      ],
+      "tags": [
+        "daily"
+      ]
+    },
+    {
+      "id": "rep-2026-12-15-3f82ecc86bd2743c",
+      "title": "EUR-Lex Daily Digest — 2026-12-15",
+      "summary": "On Tuesday, MEPs endorsed the appointment of Pablo Hernández de Cos as the next president of the European Central Bank (ECB). Committee on Economic and Monetary Affairs Source : © European Union, 2026 - EP ; On Tuesday, MEPs endorsed the appointment of Pablo Hernández de Cos as the next president of the European Central Bank (ECB). Committee on Economic and Monetary Affairs Source : © European Union, 2026 - EP ; The European Banking Authority (EBA) today launched a public consultation on amendments to the draft Re…",
+      "url": "https://github.com/DanielTNL/EURLex/blob/main/reports/2026-12-15.md",
       "kind": "report",
       "source": "EURLex reports",
       "date": "2026-12-15",
@@ -68,10 +82,10 @@
         "Defence & Security"
       ],
       "tags": [
-        "Defence & Security",
+        "EUR-Lex",
         "EU",
         "law",
-        "EUR-Lex"
+        "Defence & Security"
       ]
     },
     {
@@ -86,10 +100,10 @@
         "Defence & Security"
       ],
       "tags": [
-        "Defence & Security",
+        "EUR-Lex",
         "EU",
         "law",
-        "EUR-Lex"
+        "Defence & Security"
       ]
     },
     {
@@ -104,12 +118,14 @@
         "Defence & Security"
       ],
       "tags": [
-        "Defence & Security",
+        "EUR-Lex",
         "EU",
         "law",
-        "EUR-Lex"
+        "Defence & Security"
       ]
-    },
+    }
+  ],
+  "related_documents": [
     {
       "id": "15e7bade44129261",
       "title": "Judgment of the General Court (Third Chamber) of 10 June 2026 (Extracts): IQ v European Defence Agency: Civil service – Members of the temporary staff – EDA staff – Refusal of the request to initiate an invalidity procedure – Article 77 of the EDA Staff Regulations – Abuse of rights – Error of assessment: Case T-204/25.",
@@ -122,14 +138,12 @@
         "Defence & Security"
       ],
       "tags": [
-        "Defence & Security",
+        "EUR-Lex",
         "EU",
         "law",
-        "EUR-Lex"
+        "Defence & Security"
       ]
-    }
-  ],
-  "related_documents": [
+    },
     {
       "id": "ffba2e3d2b094c79",
       "title": "COMMISSION STAFF WORKING DOCUMENT Accompanying the document COMMUNICATION FROM THE COMMISSION TO THE EUROPEAN PARLIAMENT, THE COUNCIL, THE EUROPEAN CENTRAL BANK, THE EUROPEAN ECONOMIC AND SOCIAL COMMITEE AND THE COMMITTEE OF THE REGIONS Competitiveness of the Banking Sector and the Single Market in Banking",
@@ -142,10 +156,10 @@
         "Other"
       ],
       "tags": [
-        "EU",
-        "law",
         "Other",
-        "EUR-Lex"
+        "EUR-Lex",
+        "EU",
+        "law"
       ]
     },
     {
@@ -160,10 +174,10 @@
         "Other"
       ],
       "tags": [
-        "EU",
-        "law",
         "Other",
-        "EUR-Lex"
+        "EUR-Lex",
+        "EU",
+        "law"
       ]
     },
     {
@@ -178,10 +192,10 @@
         "Other"
       ],
       "tags": [
-        "EU",
-        "law",
         "Other",
-        "EUR-Lex"
+        "EUR-Lex",
+        "EU",
+        "law"
       ]
     },
     {
@@ -196,17 +210,17 @@
         "Other"
       ],
       "tags": [
-        "EU",
-        "law",
         "Other",
-        "EUR-Lex"
+        "EUR-Lex",
+        "EU",
+        "law"
       ]
     },
     {
-      "id": "2b5f0a802bb14bb6",
-      "title": "Opinion of the European Central Bank of 8 December 2026 on the circulation of securities (CON/2026/40)",
+      "id": "9f51333909244158",
+      "title": "Opinion of the European Central Bank of 9 December 2026 on the designation of the Bank of Greece as the national resolution authority for insurance and reinsurance undertakings (CON/2026/41)",
       "summary": "",
-      "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:52026AB0040",
+      "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:52026AB0041",
       "kind": "post",
       "source": "EUR-Lex",
       "date": "2026-12-15",
@@ -214,28 +228,10 @@
         "Other"
       ],
       "tags": [
-        "EU",
-        "law",
         "Other",
-        "EUR-Lex"
-      ]
-    },
-    {
-      "id": "96939d592604ab94",
-      "title": "COMMUNICATION FROM THE COMMISSION TO THE EUROPEAN PARLIAMENT, THE COUNCIL, THE EUROPEAN ECONOMIC AND SOCIAL COMMITTEE AND THE COMMITTEE OF THE REGIONS RESourceEU Action Plan Accelerating our critical raw materials strategy to adapt to a new reality",
-      "summary": "",
-      "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:52025DC0945",
-      "kind": "post",
-      "source": "EUR-Lex",
-      "date": "2026-12-15",
-      "categories": [
-        "De-risking & Investment"
-      ],
-      "tags": [
-        "De-risking & Investment",
+        "EUR-Lex",
         "EU",
-        "law",
-        "EUR-Lex"
+        "law"
       ]
     }
   ],
