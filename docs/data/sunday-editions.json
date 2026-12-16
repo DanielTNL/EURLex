@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T13:55:35.581057+00:00",
+  "generated_at": "2026-12-16T19:50:14.792328+00:00",
   "latest_end_date": "2026-12-16",
   "items": [
     {
@@ -39,15 +39,15 @@
         "daily",
         "Defence & Security",
         "AI/Autonomy",
+        "CMU & Financial Markets",
         "Other",
-        "De-risking & Investment",
-        "CMU & Financial Markets"
+        "De-risking & Investment"
       ],
       "important_documents": [
         {
           "id": "rep-2026-12-16-d265bab4904988f5",
           "title": "Daily Digest — 2026-12-16",
-          "summary": "_Items in last 24h: 124_ 1. CONSIL:ST_16354_2026_INIT: AOB item for the meeting of the General Affairs Council on 15 December 2026 Omnibus simplification packages: progress report - Information from the Presidency Bron: eur-lex.europa.eu · Datum: 2026-12-16T13:48:31.220683+00:00 Programma: Other/NA",
+          "summary": "_Items in last 24h: 150_ 1. European Economic and Social Committee Bron: eur-lex.europa.eu · Datum: 2026-12-16T19:46:11.674536+00:00 Programma: Other/NA Tech: Cybersecurity Do you want to help improving EUR-Lex ? This is a list of experimental features that you can enable. These features are still under development; they are not fully tested, and might reduce EUR-Lex stability. Don't forget to give your feedback! This document is an excerpt from the EUR-Lex website EU law EU case-law Official Journal National law…",
           "url": "https://github.com/DanielTNL/EURLex/blob/main/reports/daily/2026-12-16.md",
           "kind": "report",
           "source": "EURLex reports",
@@ -86,9 +86,9 @@
             "Defence & Security"
           ],
           "tags": [
-            "EU",
             "law",
             "EUR-Lex",
+            "EU",
             "Defence & Security"
           ]
         },
@@ -104,9 +104,9 @@
             "Defence & Security"
           ],
           "tags": [
-            "EU",
             "law",
             "EUR-Lex",
+            "EU",
             "Defence & Security"
           ]
         },
@@ -122,9 +122,9 @@
             "Defence & Security"
           ],
           "tags": [
-            "EU",
             "law",
             "EUR-Lex",
+            "EU",
             "Defence & Security"
           ]
         }
@@ -142,9 +142,9 @@
             "Defence & Security"
           ],
           "tags": [
-            "EU",
             "law",
             "EUR-Lex",
+            "EU",
             "Defence & Security"
           ]
         },
@@ -160,10 +160,10 @@
             "Other"
           ],
           "tags": [
-            "EU",
+            "Other",
             "law",
             "EUR-Lex",
-            "Other"
+            "EU"
           ]
         },
         {
@@ -178,10 +178,10 @@
             "Other"
           ],
           "tags": [
-            "EU",
+            "Other",
             "law",
             "EUR-Lex",
-            "Other"
+            "EU"
           ]
         },
         {
@@ -196,10 +196,10 @@
             "Other"
           ],
           "tags": [
-            "EU",
+            "Other",
             "law",
             "EUR-Lex",
-            "Other"
+            "EU"
           ]
         },
         {
@@ -214,10 +214,10 @@
             "Other"
           ],
           "tags": [
-            "EU",
+            "Other",
             "law",
             "EUR-Lex",
-            "Other"
+            "EU"
           ]
         },
         {
@@ -232,10 +232,10 @@
             "Other"
           ],
           "tags": [
-            "EU",
+            "Other",
             "law",
             "EUR-Lex",
-            "Other"
+            "EU"
           ]
         }
       ],
