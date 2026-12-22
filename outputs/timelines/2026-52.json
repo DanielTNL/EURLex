@@ -1,11 +1,323 @@
 {
   "schema": "timeline.v1",
   "window": {
-    "start": "2026-12-15T09:38:23.425019+00:00",
-    "end": "2026-12-22T09:38:23.425019+00:00",
+    "start": "2026-12-15T17:21:22.328782+00:00",
+    "end": "2026-12-22T17:21:22.328782+00:00",
     "timezone": "Europe/Amsterdam"
   },
   "events": [
+    {
+      "date": "2026-12-22T17:21:20.662560+00:00",
+      "title": "CONSIL:ST_17315_2026_ADD_21: ANNEX 1 - PART 21/21 ANNEX to the Proposal for a Regulation of the European Parliament and of the Council on the European system of national and regional accounts",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CONSIL:ST_17315_2026_ADD_21",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 22 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CONSIL:ST_17315_2026_ADD_21",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-22T17:21:19.105986+00:00",
+      "title": "SWD:2026:382:FIN: COMMISSION STAFF WORKING DOCUMENT EVALUATION Interim evaluation of the 2023-2027 strategic plans under the common agricultural policy Evaluation report",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=SWD:2026:382:FIN",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 22 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=SWD:2026:382:FIN",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-22T17:21:17.656766+00:00",
+      "title": "CONSIL:ST_17315_2026_ADD_18: ANNEX 1 - PART 18/21 ANNEX to the Proposal for a Regulation of the European Parliament and of the Council on the European system of national and regional accounts",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CONSIL:ST_17315_2026_ADD_18",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 22 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CONSIL:ST_17315_2026_ADD_18",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-22T17:21:16.161550+00:00",
+      "title": "CONSIL:ST_17315_2026_ADD_13: ANNEX 1 - PART 13/21 ANNEX to the Proposal for a Regulation of the European Parliament and of the Council on the European system of national and regional accounts",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CONSIL:ST_17315_2026_ADD_13",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 22 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CONSIL:ST_17315_2026_ADD_13",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-22T17:21:14.591648+00:00",
+      "title": "SWD:2026:383:FIN: COMMISSION STAFF WORKING DOCUMENT EXECUTIVE SUMMARY OF THE EVALUATION Interim evaluation of the 2023-2027 strategic plans under the common agricultural policy",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=SWD:2026:383:FIN",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 22 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=SWD:2026:383:FIN",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-22T17:21:13.022615+00:00",
+      "title": "SWD:2026:379:FIN: COMMISSION STAFF WORKING DOCUMENT EVALUATION Commission staff working document accompanying the independent interim evaluation report on the implementation of the Ukraine Facility",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=SWD:2026:379:FIN",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 22 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=SWD:2026:379:FIN",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-22T17:21:11.371632+00:00",
+      "title": "CONSIL:ST_17315_2026_ADD_5: ANNEX 1 - PART 5/21 ANNEX to the Proposal for a Regulation of the European Parliament and of the Council on the European system of national and regional accounts",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CONSIL:ST_17315_2026_ADD_5",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 22 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CONSIL:ST_17315_2026_ADD_5",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-22T17:21:09.930228+00:00",
+      "title": "SWD:2026:378:FIN: COMMISSION STAFF WORKING DOCUMENT 2026 Strategic Foresight Report Global perspectives",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=SWD:2026:378:FIN",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 22 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=SWD:2026:378:FIN",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-22T17:21:08.333636+00:00",
+      "title": "CONSIL:ST_17315_2026_ADD_19: ANNEX 1 - PART 19/21 ANNEX to the Proposal for a Regulation of the European Parliament and of the Council on the European system of national and regional accounts",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CONSIL:ST_17315_2026_ADD_19",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 22 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CONSIL:ST_17315_2026_ADD_19",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-22T17:21:06.789257+00:00",
+      "title": "PI_COM:Ares(2026)12050488: COMMISSION DELEGATED REGULATION (EU) …/... supplementing Directives (EU) 2018/2001 and (EU) 2024/1788 of the European Parliament and of the Council by specifying a methodology for assessing greenhouse gas emissions savings from renewable fuels of non-biological origin and from low-carbon fuels and repealing Commission Delegated Regulations (EU) 2023/1185 and (EU) 2025/2359",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=PI_COM:Ares(2026)12050488",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 22 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=PI_COM:Ares(2026)12050488",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-22T17:21:05.187577+00:00",
+      "title": "CONSIL:ST_17315_2026_ADD_20: ANNEX 1 - PART 20/21 ANNEX to the Proposal for a Regulation of the European Parliament and of the Council on the European system of national and regional accounts",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CONSIL:ST_17315_2026_ADD_20",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 22 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CONSIL:ST_17315_2026_ADD_20",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-22T17:21:03.751799+00:00",
+      "title": "CONSIL:ST_17315_2026_ADD_17: ANNEX 1 - PART 17/21 ANNEX to the Proposal for a Regulation of the European Parliament and of the Council on the European system of national and regional accounts",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CONSIL:ST_17315_2026_ADD_17",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 22 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CONSIL:ST_17315_2026_ADD_17",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-22T17:21:02.323589+00:00",
+      "title": "CONSIL:ST_17315_2026_ADD_15: ANNEX 1 - PART 15/21 ANNEX to the Proposal for a Regulation of the European Parliament and of the Council on the European system of national and regional accounts",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CONSIL:ST_17315_2026_ADD_15",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 22 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CONSIL:ST_17315_2026_ADD_15",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-22T17:21:00.938424+00:00",
+      "title": "CONSIL:ST_17315_2026_ADD_16: ANNEX 1 - PART 16/21 ANNEX to the Proposal for a Regulation of the European Parliament and of the Council on the European system of national and regional accounts",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CONSIL:ST_17315_2026_ADD_16",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 22 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CONSIL:ST_17315_2026_ADD_16",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-22T17:20:59.612288+00:00",
+      "title": "CONSIL:ST_17261_2026_INIT: Proposal for a REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL on establishing a framework of measures to facilitate the transport of military equipment, goods and personnel across the Union - Letter to the Chairs of the European Parliament's SEDE and TRAN Committees",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CONSIL:ST_17261_2026_INIT",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 22 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CONSIL:ST_17261_2026_INIT",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-22T17:20:58.175278+00:00",
+      "title": "SWD:2026:380:FIN: COMMISSION STAFF WORKING DOCUMENT EXECUTIVE SUMMARY OF THE EVALUATION of the Commission staff working document accompanying the independent interim evaluation report on the implementation of the Ukraine Facility",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=SWD:2026:380:FIN",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 22 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=SWD:2026:380:FIN",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-22T17:20:56.655092+00:00",
+      "title": "CONSIL:ST_17315_2026_ADD_4: ANNEX 1 - PART 4/21 ANNEX to the Proposal for a Regulation of the European Parliament and of the Council on the European system of national and regional accounts",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CONSIL:ST_17315_2026_ADD_4",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 22 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CONSIL:ST_17315_2026_ADD_4",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-22T17:20:55.158007+00:00",
+      "title": "CELEX:32026M12667: Commission Decision of 17/12/2026 declaring a concentration to be compatible with the common market (Case No COMP/M.12667 - HSAM / KENON / ANTIN / VICINITY ENERGY) according to Council Regulation (EC) No 139/2004 (Only the English text is authentic)",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:32026M12667",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 22 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:32026M12667",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-22T17:20:53.799930+00:00",
+      "title": "CONSIL:ST_17534_2026_INIT: OPINION European Economic and Social Committee - Proposal for a REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL establishing a framework for measures in Member States to safeguard housing affordability and availability (Affordable Housing Act) [COM(2026)599 - 2026/0268 (COD)]",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CONSIL:ST_17534_2026_INIT",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 22 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CONSIL:ST_17534_2026_INIT",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-22T17:20:50.973934+00:00",
+      "title": "COM:2026:709:FIN: Recommendation for a COUNCIL RECOMMENDATION with a view to bringing an end to the situation of an excessive deficit in Hungary",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=COM:2026:709:FIN",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 22 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=COM:2026:709:FIN",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-22T17:20:49.431004+00:00",
+      "title": "COM:2026:711:FIN: Recommendation for a COUNCIL DECISION giving notice to Bulgaria to take measures for the deficit reduction judged necessary in order to remedy the situation of excessive deficit",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=COM:2026:711:FIN",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 22 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=COM:2026:711:FIN",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-22T17:20:46.371036+00:00",
+      "title": "CELEX:02009L0065-20270416: Directive 2009/65/EC of the European Parliament and of the Council of 13 July 2009 on the coordination of laws, regulations and administrative provisions relating to undertakings for collective investment in transferable securities (UCITS) (recast) (Text with EEA relevance)",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:02009L0065-20270416",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 22 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:02009L0065-20270416",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-22T17:20:39.220837+00:00",
+      "title": "COM:2026:708:FIN: Recommendation for a COUNCIL RECOMMENDATION allowing Lithuania to deviate from the maximum growth rates of net expenditure as set by the Council under Regulation (EU) 2024/1263 of the European Parliament and of the Council (Activation of the national escape clause)",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=COM:2026:708:FIN",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 22 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=COM:2026:708:FIN",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-22T17:20:37.719620+00:00",
+      "title": "COM:2026:712:FIN: REPORT FROM THE COMMISSION TO THE COUNCIL Report on the emergency measures addressing the serious economic difficulties caused by Russia’s actions in the context of the war of aggression against Ukraine pursuant to Article 5 of Council Regulation (EU) No 2025/2600",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=COM:2026:712:FIN",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 22 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=COM:2026:712:FIN",
+      "amounts": []
+    },
     {
       "date": "2026-12-22T09:38:21.813243+00:00",
       "title": "CONSIL:ST_17352_2026_ADD_3: PART 1/3 COMMISSION STAFF WORKING DOCUMENT IMPACT ASSESSMENT REPORT Accompanying the document Proposal for a DIRECTIVE OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL on improving working conditions, health and safety at work and implementation of workers' rights (Quality Jobs Act), amending Directive 2009/148/EC of the European Parliament and of the Council and Council Directives 89/391/EEC, 91/383/EEC, 92/29/EEC and 94/33/EC, and repealing Council Directives 89/654/EEC and 90/270/EEC",
@@ -576,6 +888,84 @@
       "tech_area": [],
       "stage": "NA",
       "short": "References • Source — 22 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CONSIL:ST_17315_2026_ADD_17",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-21T23:00:00+00:00",
+      "title": "CELEX:32026B06259: Statement of revenue and expenditure for the 2027 financial year – Translation Centre for the Bodies of the European Union (CdT)",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:32026B06259",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 21 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:32026B06259",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-21T23:00:00+00:00",
+      "title": "CELEX:52026XC06687: Publication of the communication of an approved standard amendment to a product specification of a geographical indication in accordance with Article 5(4) of Commission Delegated Regulation (EU) 2025/27",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:52026XC06687",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 21 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:52026XC06687",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-21T23:00:00+00:00",
+      "title": "CELEX:52026M12643: Prior notification of a concentration (Case M.12643 – APOLLO / SHI / EASYJET) – Candidate case for simplified procedure",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:52026M12643",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 21 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:52026M12643",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-21T23:00:00+00:00",
+      "title": "CELEX:52026XC06646: Publication of the communication of an approved standard amendment to a product specification of a geographical indication in accordance with Article 5(4) of Commission Delegated Regulation (EU) 2025/27",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:52026XC06646",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 21 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:52026XC06646",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-21T23:00:00+00:00",
+      "title": "CELEX:32026B06152: Statement of revenue and expenditure for the 2026 financial year – Translation Centre for the Bodies of the European Union (CdT) – amending budget No 1",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:32026B06152",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 21 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:32026B06152",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-21T23:00:00+00:00",
+      "title": "CELEX:32026B06283: Statement of revenue and expenditure for the 2026 financial year – European Union Agency for Criminal Justice Cooperation (Eurojust) – amending budget No 1",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:32026B06283",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 21 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:32026B06283",
       "amounts": []
     },
     {
@@ -7832,62 +8222,6 @@
       "tech_area": [],
       "stage": "NA",
       "short": "References • Source — 15 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=COM:2026:1165:FIN",
-      "amounts": []
-    },
-    {
-      "date": "2026-12-15T12:00:00+00:00",
-      "title": "Your gateway to the European Union",
-      "url": "https://european-union.europa.eu/index_en",
-      "doc_type": "Blog/News",
-      "programme": [
-        "Other/NA"
-      ],
-      "tech_area": [],
-      "stage": "NA",
-      "short": "All featured news are available in the 24 EU official languages via machine translation. The next series of euro banknotes will feature rivers and birds. The winning design got the most positive feedback across the euro area in a public",
-      "amounts": []
-    },
-    {
-      "date": "2026-12-15T12:00:00+00:00",
-      "title": "Your gateway to the European Union",
-      "url": "https://european-union.europa.eu/index_en",
-      "doc_type": "Blog/News",
-      "programme": [
-        "Other/NA"
-      ],
-      "tech_area": [],
-      "stage": "NA",
-      "short": "All featured news are available in the 24 EU official languages via machine translation. The next series of euro banknotes will feature rivers and birds. The winning design got the most positive feedback across the euro area in a public",
-      "amounts": []
-    },
-    {
-      "date": "2026-12-15T12:00:00+00:00",
-      "title": "Your gateway to the European Union",
-      "url": "https://european-union.europa.eu/index_en",
-      "doc_type": "Blog/News",
-      "programme": [
-        "Other/NA"
-      ],
-      "tech_area": [
-        "AI/Autonomy"
-      ],
-      "stage": "NA",
-      "short": "All featured news are available in the 24 EU official languages via machine translation. The newly proposed quality jobs act introduces new practical protections for the everyday realities of the modern workplace. This includes ensuring people’s jobs remain in human",
-      "amounts": []
-    },
-    {
-      "date": "2026-12-15T12:00:00+00:00",
-      "title": "Your gateway to the European Union",
-      "url": "https://european-union.europa.eu/index_en",
-      "doc_type": "Blog/News",
-      "programme": [
-        "Other/NA"
-      ],
-      "tech_area": [
-        "AI/Autonomy"
-      ],
-      "stage": "NA",
-      "short": "All featured news are available in the 24 EU official languages via machine translation. The newly proposed quality jobs act introduces new practical protections for the everyday realities of the modern workplace. This includes ensuring people’s jobs remain in human",
       "amounts": []
     }
   ]
