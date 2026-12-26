@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T09:15:11.971961+00:00",
+  "generated_at": "2026-12-26T16:00:55.778737+00:00",
   "latest_date": "2026-12-26",
   "items": [
     {
@@ -36,7 +36,7 @@
         {
           "id": "rep-2026-12-26-49e5fd18debc6596",
           "title": "Daily Digest — 2026-12-26",
-          "summary": "_Items in last 24h: 122_ 1. Why implement ELI? Bron: eur-lex.europa.eu · Datum: 2026-12-26T09:09:57.930306+00:00 Programma: Other/NA",
+          "summary": "_Items in last 24h: 72_ 1. Why implement ELI? Bron: eur-lex.europa.eu · Datum: 2026-12-26T09:09:57.930306+00:00 Programma: Other/NA",
           "url": "https://github.com/DanielTNL/EURLex/blob/main/reports/daily/2026-12-26.md",
           "kind": "report",
           "source": "EURLex reports",
@@ -228,7 +228,7 @@
         "posts": 19,
         "reports": 2,
         "digest_items": 46,
-        "timeline_events": 0
+        "timeline_events": 46
       }
     },
     {
@@ -438,7 +438,7 @@
       "signal_counts": {
         "posts": 0,
         "reports": 2,
-        "digest_items": 76,
+        "digest_items": 26,
         "timeline_events": 76
       }
     },
@@ -1711,7 +1711,7 @@
         "posts": 0,
         "reports": 2,
         "digest_items": 0,
-        "timeline_events": 80
+        "timeline_events": 30
       }
     },
     {
@@ -1811,9 +1811,9 @@
             "Defence & Security"
           ],
           "tags": [
-            "AI & Digital",
             "Defence & Security",
-            "external"
+            "external",
+            "AI & Digital"
           ]
         }
       ],
