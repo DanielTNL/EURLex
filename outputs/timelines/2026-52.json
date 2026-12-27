@@ -1,11 +1,523 @@
 {
   "schema": "timeline.v1",
   "window": {
-    "start": "2026-12-20T09:30:51.424638+00:00",
-    "end": "2026-12-27T09:30:51.424638+00:00",
+    "start": "2026-12-20T16:48:21.039180+00:00",
+    "end": "2026-12-27T16:48:21.039180+00:00",
     "timezone": "Europe/Amsterdam"
   },
   "events": [
+    {
+      "date": "2026-12-27T16:48:19.411672+00:00",
+      "title": "EUR-Lex - ST_17315_2026_ADD_19 - EN - EUR-Lex",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CONSIL%3AST_17315_2026_ADD_19",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "Do you want to help improving EUR-Lex ? This is a list of experimental features that you can enable. These features are still under development; they are not fully tested, and might reduce EUR-Lex stability. Don't forget to give your",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-27T16:48:16.273584+00:00",
+      "title": "EUR-Lex - Ares(2026)12050488 - EN - EUR-Lex",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=PI_COM%3AAres%282026%2912050488",
+      "doc_type": "Report",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [
+        "Cybersecurity",
+        "Energy_Tech"
+      ],
+      "stage": "NA",
+      "short": "Do you want to help improving EUR-Lex ? This is a list of experimental features that you can enable. These features are still under development; they are not fully tested, and might reduce EUR-Lex stability. Don't forget to give your",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-27T16:48:13.807182+00:00",
+      "title": "EUR-Lex - ST_17261_2026_INIT - EN - EUR-Lex",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CONSIL%3AST_17261_2026_INIT",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "Do you want to help improving EUR-Lex ? This is a list of experimental features that you can enable. These features are still under development; they are not fully tested, and might reduce EUR-Lex stability. Don't forget to give your",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-27T16:48:10.568475+00:00",
+      "title": "EUR-Lex - SWD:2026:380:FIN - EN - EUR-Lex",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=SWD%3A2026%3A380%3AFIN",
+      "doc_type": "Report",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "Do you want to help improving EUR-Lex ? This is a list of experimental features that you can enable. These features are still under development; they are not fully tested, and might reduce EUR-Lex stability. Don't forget to give your",
+      "amounts": [
+        {
+          "amount": 87000000000.0,
+          "currency": "EUR"
+        },
+        {
+          "amount": 272000000000.0,
+          "currency": "EUR"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-27T16:48:08.188637+00:00",
+      "title": "EUR-Lex - ST_17315_2026_ADD_17 - EN - EUR-Lex",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CONSIL%3AST_17315_2026_ADD_17",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "Do you want to help improving EUR-Lex ? This is a list of experimental features that you can enable. These features are still under development; they are not fully tested, and might reduce EUR-Lex stability. Don't forget to give your",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-27T16:48:05.555916+00:00",
+      "title": "EUR-Lex - ST_17315_2026_ADD_15 - EN - EUR-Lex",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CONSIL%3AST_17315_2026_ADD_15",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "Do you want to help improving EUR-Lex ? This is a list of experimental features that you can enable. These features are still under development; they are not fully tested, and might reduce EUR-Lex stability. Don't forget to give your",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-27T16:47:59.079528+00:00",
+      "title": "EUR-Lex - ST_17315_2026_ADD_16 - EN - EUR-Lex",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CONSIL%3AST_17315_2026_ADD_16",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "Do you want to help improving EUR-Lex ? This is a list of experimental features that you can enable. These features are still under development; they are not fully tested, and might reduce EUR-Lex stability. Don't forget to give your",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-27T16:47:53.145242+00:00",
+      "title": "EUR-Lex - ST_17315_2026_ADD_20 - EN - EUR-Lex",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CONSIL%3AST_17315_2026_ADD_20",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "Do you want to help improving EUR-Lex ? This is a list of experimental features that you can enable. These features are still under development; they are not fully tested, and might reduce EUR-Lex stability. Don't forget to give your",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-27T16:47:48.016480+00:00",
+      "title": "EUR-Lex - ST_17315_2026_ADD_4 - EN - EUR-Lex",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CONSIL%3AST_17315_2026_ADD_4",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "Do you want to help improving EUR-Lex ? This is a list of experimental features that you can enable. These features are still under development; they are not fully tested, and might reduce EUR-Lex stability. Don't forget to give your",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-27T16:47:44.977397+00:00",
+      "title": "Decision - 17 December 2026 - EN - EUR-Lex",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026M12667",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "Do you want to help improving EUR-Lex ? This is a list of experimental features that you can enable. These features are still under development; they are not fully tested, and might reduce EUR-Lex stability. Don't forget to give your",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-27T16:47:42.254179+00:00",
+      "title": "EUR-Lex - ST_17534_2026_INIT - EN - EUR-Lex",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CONSIL%3AST_17534_2026_INIT",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [
+        "Cybersecurity"
+      ],
+      "stage": "NA",
+      "short": "Do you want to help improving EUR-Lex ? This is a list of experimental features that you can enable. These features are still under development; they are not fully tested, and might reduce EUR-Lex stability. Don't forget to give your",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-27T16:47:39.946395+00:00",
+      "title": "EUR-Lex - COM:2026:709:FIN - EN - EUR-Lex",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=COM%3A2026%3A709%3AFIN",
+      "doc_type": "Report",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "Do you want to help improving EUR-Lex ? This is a list of experimental features that you can enable. These features are still under development; they are not fully tested, and might reduce EUR-Lex stability. Don't forget to give your",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-27T16:47:37.555213+00:00",
+      "title": "EUR-Lex - COM:2026:711:FIN - EN - EUR-Lex",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=COM%3A2026%3A711%3AFIN",
+      "doc_type": "Report",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "Do you want to help improving EUR-Lex ? This is a list of experimental features that you can enable. These features are still under development; they are not fully tested, and might reduce EUR-Lex stability. Don't forget to give your",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-27T16:47:34.945488+00:00",
+      "title": "EUR-Lex - 02009L0065-20270416 - EN - EUR-Lex",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02009L0065-20270416",
+      "doc_type": "Guidance/Notice",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "Do you want to help improving EUR-Lex ? This is a list of experimental features that you can enable. These features are still under development; they are not fully tested, and might reduce EUR-Lex stability. Don't forget to give your",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-27T16:47:31.795343+00:00",
+      "title": "EUR-Lex - 02014R0909-20271011 - EN - EUR-Lex",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02014R0909-20271011",
+      "doc_type": "Guidance/Notice",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "Do you want to help improving EUR-Lex ? This is a list of experimental features that you can enable. These features are still under development; they are not fully tested, and might reduce EUR-Lex stability. Don't forget to give your",
+      "amounts": [
+        {
+          "amount": 5000000.0,
+          "currency": "EUR"
+        },
+        {
+          "amount": 20000000.0,
+          "currency": "EUR"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-27T16:47:29.109189+00:00",
+      "title": "EUR-Lex - 02022D0911-20261114 - EN - EUR-Lex",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02022D0911-20261114",
+      "doc_type": "Report",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "Do you want to help improving EUR-Lex ? This is a list of experimental features that you can enable. These features are still under development; they are not fully tested, and might reduce EUR-Lex stability. Don't forget to give your",
+      "amounts": [
+        {
+          "amount": 50.0,
+          "currency": "EUR"
+        },
+        {
+          "amount": 25.0,
+          "currency": "EUR"
+        },
+        {
+          "amount": 12.5,
+          "currency": "EUR"
+        },
+        {
+          "amount": 50.0,
+          "currency": "EUR"
+        },
+        {
+          "amount": 25.0,
+          "currency": "EUR"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-27T16:47:26.491218+00:00",
+      "title": "EUR-Lex - 02023R1542-20261111 - EN - EUR-Lex",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02023R1542-20261111",
+      "doc_type": "Report",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [
+        "Cybersecurity",
+        "Energy_Tech"
+      ],
+      "stage": "NA",
+      "short": "Do you want to help improving EUR-Lex ? This is a list of experimental features that you can enable. These features are still under development; they are not fully tested, and might reduce EUR-Lex stability. Don't forget to give your",
+      "amounts": [
+        {
+          "amount": 40000000.0,
+          "currency": "EUR"
+        },
+        {
+          "amount": 40000000.0,
+          "currency": "EUR"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-27T16:47:23.729389+00:00",
+      "title": "EUR-Lex - 02019R0452-20261207 - EN - EUR-Lex",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02019R0452-20261207",
+      "doc_type": "Guidance/Notice",
+      "programme": [
+        "EDF",
+        "InvestEU"
+      ],
+      "tech_area": [
+        "AI/Autonomy",
+        "Advanced_Semiconductors",
+        "Quantum",
+        "Biotech",
+        "Cybersecurity",
+        "Robotics/Drones",
+        "Energy_Tech"
+      ],
+      "stage": "NA",
+      "short": "Do you want to help improving EUR-Lex ? This is a list of experimental features that you can enable. These features are still under development; they are not fully tested, and might reduce EUR-Lex stability. Don't forget to give your",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-27T16:47:21.078495+00:00",
+      "title": "EUR-Lex - 02012D0119-20261120 - EN - EUR-Lex",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02012D0119-20261120",
+      "doc_type": "Guidance/Notice",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [
+        "Cybersecurity"
+      ],
+      "stage": "NA",
+      "short": "Do you want to help improving EUR-Lex ? This is a list of experimental features that you can enable. These features are still under development; they are not fully tested, and might reduce EUR-Lex stability. Don't forget to give your",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-27T16:47:18.229949+00:00",
+      "title": "EUR-Lex - COM:2026:712:FIN - EN - EUR-Lex",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=COM%3A2026%3A712%3AFIN",
+      "doc_type": "Report",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [
+        "Cybersecurity",
+        "Robotics/Drones",
+        "Positioning/Navigation/Timing"
+      ],
+      "stage": "NA",
+      "short": "Do you want to help improving EUR-Lex ? This is a list of experimental features that you can enable. These features are still under development; they are not fully tested, and might reduce EUR-Lex stability. Don't forget to give your",
+      "amounts": [
+        {
+          "amount": 20000000000.0,
+          "currency": "EUR"
+        },
+        {
+          "amount": 365000000000.0,
+          "currency": "EUR"
+        },
+        {
+          "amount": 155000000000.0,
+          "currency": "EUR"
+        },
+        {
+          "amount": 270000000000.0,
+          "currency": "EUR"
+        },
+        {
+          "amount": 1287000000000.0,
+          "currency": "EUR"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-27T16:47:15.802214+00:00",
+      "title": "EUR-Lex - COM:2026:708:FIN - EN - EUR-Lex",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=COM%3A2026%3A708%3AFIN",
+      "doc_type": "Guidance/Notice",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [
+        "Energy_Tech"
+      ],
+      "stage": "NA",
+      "short": "Do you want to help improving EUR-Lex ? This is a list of experimental features that you can enable. These features are still under development; they are not fully tested, and might reduce EUR-Lex stability. Don't forget to give your",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-27T16:47:13.553315+00:00",
+      "title": "EUR-Lex - COM:2026:714:FIN - EN - EUR-Lex",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=COM%3A2026%3A714%3AFIN",
+      "doc_type": "Award/Grant",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [
+        "Cybersecurity"
+      ],
+      "stage": "NA",
+      "short": "Do you want to help improving EUR-Lex ? This is a list of experimental features that you can enable. These features are still under development; they are not fully tested, and might reduce EUR-Lex stability. Don't forget to give your",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-27T16:47:11.277709+00:00",
+      "title": "EUR-Lex - 62026TO0400(01) - EN - EUR-Lex",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62026TO0400%2801%29",
+      "doc_type": "Blog/News",
+      "programme": [
+        "EDF"
+      ],
+      "tech_area": [
+        "Cybersecurity"
+      ],
+      "stage": "NA",
+      "short": "Do you want to help improving EUR-Lex ? This is a list of experimental features that you can enable. These features are still under development; they are not fully tested, and might reduce EUR-Lex stability. Don't forget to give your",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-27T16:47:06.890893+00:00",
+      "title": "EUR-Lex - 62026TO0399(01) - EN - EUR-Lex",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62026TO0399%2801%29",
+      "doc_type": "Blog/News",
+      "programme": [
+        "EDF"
+      ],
+      "tech_area": [
+        "Cybersecurity"
+      ],
+      "stage": "NA",
+      "short": "Do you want to help improving EUR-Lex ? This is a list of experimental features that you can enable. These features are still under development; they are not fully tested, and might reduce EUR-Lex stability. Don't forget to give your",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-27T16:47:01.884491+00:00",
+      "title": "EUR-Lex - 62026TO0412(01) - EN - EUR-Lex",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62026TO0412%2801%29",
+      "doc_type": "Blog/News",
+      "programme": [
+        "EDF"
+      ],
+      "tech_area": [
+        "Cybersecurity"
+      ],
+      "stage": "NA",
+      "short": "Do you want to help improving EUR-Lex ? This is a list of experimental features that you can enable. These features are still under development; they are not fully tested, and might reduce EUR-Lex stability. Don't forget to give your",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-27T16:46:59.397313+00:00",
+      "title": "EUR-Lex - 62026TO0402(01) - EN - EUR-Lex",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62026TO0402%2801%29",
+      "doc_type": "Blog/News",
+      "programme": [
+        "EDF"
+      ],
+      "tech_area": [
+        "Cybersecurity"
+      ],
+      "stage": "NA",
+      "short": "Do you want to help improving EUR-Lex ? This is a list of experimental features that you can enable. These features are still under development; they are not fully tested, and might reduce EUR-Lex stability. Don't forget to give your",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-27T16:46:55.836770+00:00",
+      "title": "EUR-Lex - SWD:2026:385:FIN - EN - EUR-Lex",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=SWD%3A2026%3A385%3AFIN",
+      "doc_type": "Guidance/Notice",
+      "programme": [
+        "EIB"
+      ],
+      "tech_area": [
+        "Cybersecurity"
+      ],
+      "stage": "NA",
+      "short": "Do you want to help improving EUR-Lex ? This is a list of experimental features that you can enable. These features are still under development; they are not fully tested, and might reduce EUR-Lex stability. Don't forget to give your",
+      "amounts": [
+        {
+          "amount": 12000000000.0,
+          "currency": "EUR"
+        },
+        {
+          "amount": 1000000000.0,
+          "currency": "EUR"
+        },
+        {
+          "amount": 5000000000.0,
+          "currency": "EUR"
+        },
+        {
+          "amount": 18000000000.0,
+          "currency": "EUR"
+        },
+        {
+          "amount": 12000000000.0,
+          "currency": "EUR"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-27T16:46:52.032640+00:00",
+      "title": "EUR-Lex - SWD:2026:384:FIN - EN - EUR-Lex",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=SWD%3A2026%3A384%3AFIN",
+      "doc_type": "Guidance/Notice",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [
+        "Cybersecurity",
+        "Robotics/Drones"
+      ],
+      "stage": "NA",
+      "short": "Do you want to help improving EUR-Lex ? This is a list of experimental features that you can enable. These features are still under development; they are not fully tested, and might reduce EUR-Lex stability. Don't forget to give your",
+      "amounts": [
+        {
+          "amount": 645000000.0,
+          "currency": "EUR"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-27T16:46:47.977811+00:00",
+      "title": "EUR-Lex - COM:2026:713:FIN - EN - EUR-Lex",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=COM%3A2026%3A713%3AFIN",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "Do you want to help improving EUR-Lex ? This is a list of experimental features that you can enable. These features are still under development; they are not fully tested, and might reduce EUR-Lex stability. Don't forget to give your",
+      "amounts": []
+    },
     {
       "date": "2026-12-26T09:09:57.930306+00:00",
       "title": "Why implement ELI?",
@@ -4461,396 +4973,6 @@
       "tech_area": [],
       "stage": "NA",
       "short": "References • Source — 20 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=OJ:L_202602850",
-      "amounts": []
-    },
-    {
-      "date": "2026-12-20T15:30:59.905256+00:00",
-      "title": "CONSIL:ST_17443_2026_INIT: Proposal for a COUNCIL DECISION on the conclusion of the Agreement between the European Union and Australia on trade in wine",
-      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CONSIL:ST_17443_2026_INIT",
-      "doc_type": "Blog/News",
-      "programme": [
-        "Other/NA"
-      ],
-      "tech_area": [],
-      "stage": "NA",
-      "short": "References • Source — 20 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CONSIL:ST_17443_2026_INIT",
-      "amounts": []
-    },
-    {
-      "date": "2026-12-20T15:30:58.507652+00:00",
-      "title": "CONSIL:ST_17423_2026_INIT: Proposal for a COUNCIL DECISION on the signing of the Free Trade Agreement between the European Union and Australia",
-      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CONSIL:ST_17423_2026_INIT",
-      "doc_type": "Blog/News",
-      "programme": [
-        "Other/NA"
-      ],
-      "tech_area": [],
-      "stage": "NA",
-      "short": "References • Source — 20 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CONSIL:ST_17423_2026_INIT",
-      "amounts": []
-    },
-    {
-      "date": "2026-12-20T15:30:57.107733+00:00",
-      "title": "CELEX:62024CJ0773: Judgment of the Court (Fourth Chamber) of 17 December 2026.#A. v Lietuvos bankas.#Reference for a preliminary ruling – Regulation (EU) No 596/2014 – Market abuse – Article 7(1)(a) – Inside information – Article 8 – Insider dealing – Burden of proof – Article 9 – Legitimate behaviour – Article 9(2)(b) – Transaction carried out by an investment firm in the normal course of the exercise of its duties – Disposal of securities by an investment firm in possession of inside information – Article 9(6) – Existence of an illegitimate reason – Article 14 – Prohibition on insider dealing and unlawful disclosure of inside information – Criteria.#Case C-773/24.",
-      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:62024CJ0773",
-      "doc_type": "Blog/News",
-      "programme": [
-        "Other/NA"
-      ],
-      "tech_area": [],
-      "stage": "NA",
-      "short": "References • Source — 20 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:62024CJ0773",
-      "amounts": []
-    },
-    {
-      "date": "2026-12-20T15:30:55.535288+00:00",
-      "title": "CELEX:62024CJ0641: Judgment of the Court (Fifth Chamber) of 17 December 2026.#Hungary v European Commission.#Appeal – Access to documents – Regulation (EC) No 1049/2001 – European Structural and Investment Funds – Regulation (EU) No 1303/2013 – Operational programme – Application for access to correspondence between Hungary and the European Commission concerning a draft call for proposals – Objections raised by that Member State to the disclosure of the documents in question – Commission decision rejecting those objections and granting access to the documents – Protection of the legitimate interests of Member States – Obligation to state reasons – First subparagraph of Article 4(3) of Regulation No 1049/2001 – Scope – An institution’s ongoing decision-making process – Concept of ‘decision’ – Concept of ‘serious prejudice’ to such a decision-making process.#Case C-641/24 P.",
-      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:62024CJ0641",
-      "doc_type": "Blog/News",
-      "programme": [
-        "Other/NA"
-      ],
-      "tech_area": [],
-      "stage": "NA",
-      "short": "References • Source — 20 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:62024CJ0641",
-      "amounts": []
-    },
-    {
-      "date": "2026-12-20T15:30:54.099489+00:00",
-      "title": "CONSIL:ST_17420_2026_ADD_1: ANNEX to the Proposal for a Council Decision on the signing of the Framework Agreement on Comprehensive Partnership and Cooperation between the European Union, of the one part, and the People's Republic of Bangladesh, of the other part",
-      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CONSIL:ST_17420_2026_ADD_1",
-      "doc_type": "Blog/News",
-      "programme": [
-        "Other/NA"
-      ],
-      "tech_area": [],
-      "stage": "NA",
-      "short": "References • Source — 20 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CONSIL:ST_17420_2026_ADD_1",
-      "amounts": []
-    },
-    {
-      "date": "2026-12-20T15:30:52.462945+00:00",
-      "title": "COM:2026:694:FIN: REPORT FROM THE COMMISSION TO THE EUROPEAN PARLIAMENT AND THE COUNCIL Evaluation of the Regulation (EU) 2023/2418 of the European Parliament and of the Council of 18 October 2023 on establishing an instrument for the reinforcement of the European defence industry through common procurement (EDIRPA)",
-      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=COM:2026:694:FIN",
-      "doc_type": "Blog/News",
-      "programme": [
-        "Other/NA"
-      ],
-      "tech_area": [],
-      "stage": "NA",
-      "short": "References • Source — 20 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=COM:2026:694:FIN",
-      "amounts": []
-    },
-    {
-      "date": "2026-12-20T15:30:50.846025+00:00",
-      "title": "CELEX:62024CJ0459: Judgment of the Court (Seventh Chamber) of 17 December 2026.#Ideella föreningen Svenska Bankföreningen med firma Svenska Bankföreningen, Näringsverksamhet v European Commission.#Appeal – Aid granted by Member States – Article 107(1) TFEU – Concept of ‘State aid’ – Selectivity of a tax measure – Assessment criteria – Objective of that measure – Swedish tax law – Risk tax payable by credit institutions – Action for annulment.#Case C-459/24 P.",
-      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:62024CJ0459",
-      "doc_type": "Blog/News",
-      "programme": [
-        "Other/NA"
-      ],
-      "tech_area": [],
-      "stage": "NA",
-      "short": "References • Source — 20 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:62024CJ0459",
-      "amounts": []
-    },
-    {
-      "date": "2026-12-20T15:30:49.199600+00:00",
-      "title": "CELEX:32025M11771: Commission Decision of 12/05/2025 declaring a concentration to be compatible with the common market (Case No COMP/M.11771 - ADNOC / COVESTRO) according to Council Regulation (EC) No 139/2004 (Only the English text is authentic)",
-      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:32025M11771",
-      "doc_type": "Blog/News",
-      "programme": [
-        "Other/NA"
-      ],
-      "tech_area": [],
-      "stage": "NA",
-      "short": "References • Source — 20 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:32025M11771",
-      "amounts": []
-    },
-    {
-      "date": "2026-12-20T15:30:47.746641+00:00",
-      "title": "CONSIL:ST_17352_2026_INIT: Proposal for a DIRECTIVE OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL on improving working conditions, health and safety at work and implementation of workers' rights (Quality Jobs Act), amending Directive 2009/148/EC of the European Parliament and of the Council and Council Directives 89/391/EEC, 91/383/EEC, 92/29/EEC and 94/33/EC, and repealing Council Directives 89/654/EEC and 90/270/EEC",
-      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CONSIL:ST_17352_2026_INIT",
-      "doc_type": "Blog/News",
-      "programme": [
-        "Other/NA"
-      ],
-      "tech_area": [],
-      "stage": "NA",
-      "short": "References • Source — 20 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CONSIL:ST_17352_2026_INIT",
-      "amounts": []
-    },
-    {
-      "date": "2026-12-20T15:30:46.394708+00:00",
-      "title": "CONSIL:ST_17352_2026_ADD_3: PART 1/3 COMMISSION STAFF WORKING DOCUMENT IMPACT ASSESSMENT REPORT Accompanying the document Proposal for a DIRECTIVE OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL on improving working conditions, health and safety at work and implementation of workers' rights (Quality Jobs Act), amending Directive 2009/148/EC of the European Parliament and of the Council and Council Directives 89/391/EEC, 91/383/EEC, 92/29/EEC and 94/33/EC, and repealing Council Directives 89/654/EEC and 90/270/EEC",
-      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CONSIL:ST_17352_2026_ADD_3",
-      "doc_type": "Blog/News",
-      "programme": [
-        "Other/NA"
-      ],
-      "tech_area": [],
-      "stage": "NA",
-      "short": "References • Source — 20 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CONSIL:ST_17352_2026_ADD_3",
-      "amounts": []
-    },
-    {
-      "date": "2026-12-20T15:30:45.025837+00:00",
-      "title": "CELEX:32026M12531: Commission Decision of 10/12/2026 declaring a concentration to be compatible with the common market (Case No COMP/M.12531 - MUBADALA CAPITAL / PIERRE ET VACANCES) according to Council Regulation (EC) No 139/2004 (Only the English text is authentic)",
-      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:32026M12531",
-      "doc_type": "Blog/News",
-      "programme": [
-        "Other/NA"
-      ],
-      "tech_area": [],
-      "stage": "NA",
-      "short": "References • Source — 20 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:32026M12531",
-      "amounts": []
-    },
-    {
-      "date": "2026-12-20T15:30:43.677561+00:00",
-      "title": "CELEX:32026M12681: Commission Decision of 15/12/2026 declaring a concentration to be compatible with the common market (Case No COMP/M.12681 - AP / ODIDO NETHERLANDS) according to Council Regulation (EC) No 139/2004 (Only the English text is authentic)",
-      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:32026M12681",
-      "doc_type": "Blog/News",
-      "programme": [
-        "Other/NA"
-      ],
-      "tech_area": [],
-      "stage": "NA",
-      "short": "References • Source — 20 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:32026M12681",
-      "amounts": []
-    },
-    {
-      "date": "2026-12-20T15:30:42.235903+00:00",
-      "title": "COM:2026:696:FIN: Proposal for a COUNCIL DECISION on the signing of the Agreement between the European Union and Australia on trade in wine",
-      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=COM:2026:696:FIN",
-      "doc_type": "Blog/News",
-      "programme": [
-        "Other/NA"
-      ],
-      "tech_area": [],
-      "stage": "NA",
-      "short": "References • Source — 20 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=COM:2026:696:FIN",
-      "amounts": []
-    },
-    {
-      "date": "2026-12-20T15:30:40.818429+00:00",
-      "title": "CONSIL:ST_17422_2026_ADD_1: Proposal for a COUNCIL DECISION on the conclusion of the Framework Agreement on Comprehensive Partnership and Cooperation between the European Union, of the one part, and the People's Republic of Bangladesh, of the other part",
-      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CONSIL:ST_17422_2026_ADD_1",
-      "doc_type": "Blog/News",
-      "programme": [
-        "Other/NA"
-      ],
-      "tech_area": [],
-      "stage": "NA",
-      "short": "References • Source — 20 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CONSIL:ST_17422_2026_ADD_1",
-      "amounts": []
-    },
-    {
-      "date": "2026-12-20T15:30:39.354595+00:00",
-      "title": "CONSIL:ST_17319_2026_REV_1: Proposal for a DIRECTIVE OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL on the landfill of waste (recast)",
-      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CONSIL:ST_17319_2026_REV_1",
-      "doc_type": "Blog/News",
-      "programme": [
-        "Other/NA"
-      ],
-      "tech_area": [],
-      "stage": "NA",
-      "short": "References • Source — 20 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CONSIL:ST_17319_2026_REV_1",
-      "amounts": []
-    },
-    {
-      "date": "2026-12-20T15:30:37.811439+00:00",
-      "title": "CONSIL:ST_17352_2026_ADD_6: COMMISSION STAFF WORKING DOCUMENT EXECUTIVE SUMMARY OF THE IMPACT ASSESSMENT REPORT Accompanying the document Proposal for a DIRECTIVE OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL on improving working conditions, health and safety at work and implementation of workers' rights (Quality Jobs Act), amending Directive 2009/148/EC of the European Parliament and of the Council and Council Directives 89/391/EEC, 91/383/EEC, 92/29/EEC and 94/33/EC, and repealing Council Directives 89/654/EEC and 90/270/EEC",
-      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CONSIL:ST_17352_2026_ADD_6",
-      "doc_type": "Blog/News",
-      "programme": [
-        "Other/NA"
-      ],
-      "tech_area": [],
-      "stage": "NA",
-      "short": "References • Source — 20 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CONSIL:ST_17352_2026_ADD_6",
-      "amounts": []
-    },
-    {
-      "date": "2026-12-20T15:30:36.415957+00:00",
-      "title": "CONSIL:ST_17352_2026_ADD_4: PART 2/3 COMMISSION STAFF WORKING DOCUMENT IMPACT ASSESSMENT REPORT Accompanying the document Proposal for a DIRECTIVE OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL on improving working conditions, health and safety at work and implementation of workers' rights (Quality Jobs Act), amending Directive 2009/148/EC of the European Parliament and of the Council and Council Directives 89/391/EEC, 91/383/EEC, 92/29/EEC and 94/33/EC, and repealing Council Directives 89/654/EEC and 90/270/EEC",
-      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CONSIL:ST_17352_2026_ADD_4",
-      "doc_type": "Blog/News",
-      "programme": [
-        "Other/NA"
-      ],
-      "tech_area": [],
-      "stage": "NA",
-      "short": "References • Source — 20 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CONSIL:ST_17352_2026_ADD_4",
-      "amounts": []
-    },
-    {
-      "date": "2026-12-20T15:30:34.903533+00:00",
-      "title": "PI_COM:Ares(2026)11884889: COMMISSION IMPLEMENTING REGULATION (EU) …/... on the verification of compliance with the sustainability and greenhouse gas emissions saving criteria and low indirect land-use change-risk criteria in accordance with Directive (EU) 2018/2001 of the European Parliament and of the Council and repealing Commission Implementing Regulation (EU) 2022/996",
-      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=PI_COM:Ares(2026)11884889",
-      "doc_type": "Blog/News",
-      "programme": [
-        "Other/NA"
-      ],
-      "tech_area": [],
-      "stage": "NA",
-      "short": "References • Source — 20 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=PI_COM:Ares(2026)11884889",
-      "amounts": []
-    },
-    {
-      "date": "2026-12-20T15:30:33.280262+00:00",
-      "title": "CELEX:62024CJ0773_RES: Judgment of the Court (Fourth Chamber) of 17 December 2026.#A. v Lietuvos bankas.#Reference for a preliminary ruling – Regulation (EU) No 596/2014 – Market abuse – Article 7(1)(a) – Inside information – Article 8 – Insider dealing – Burden of proof – Article 9 – Legitimate behaviour – Article 9(2)(b) – Transaction carried out by an investment firm in the normal course of the exercise of its duties – Disposal of securities by an investment firm in possession of inside information – Article 9(6) – Existence of an illegitimate reason – Article 14 – Prohibition on insider dealing and unlawful disclosure of inside information – Criteria.#Case C-773/24.",
-      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:62024CJ0773_RES",
-      "doc_type": "Blog/News",
-      "programme": [
-        "Other/NA"
-      ],
-      "tech_area": [],
-      "stage": "NA",
-      "short": "References • Source — 20 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:62024CJ0773_RES",
-      "amounts": []
-    },
-    {
-      "date": "2026-12-20T15:30:31.831361+00:00",
-      "title": "CELEX:32026M12172: Commission Decision of 05/10/2026 declaring a concentration to be compatible with the common market (Case No COMP/M.12172 - STV INVEST / PROMET GROUP / NIKA DEVELOPMENT / TATRA TRUCKS JV) according to Council Regulation (EC) No 139/2004 (Only the English text is authentic)",
-      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:32026M12172",
-      "doc_type": "Blog/News",
-      "programme": [
-        "Other/NA"
-      ],
-      "tech_area": [],
-      "stage": "NA",
-      "short": "References • Source — 20 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:32026M12172",
-      "amounts": []
-    },
-    {
-      "date": "2026-12-20T15:30:30.265840+00:00",
-      "title": "CONSIL:ST_17352_2026_ADD_5: PART 3/3 COMMISSION STAFF WORKING DOCUMENT IMPACT ASSESSMENT REPORT Accompanying the document Proposal for a DIRECTIVE OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL on improving working conditions, health and safety at work and implementation of workers' rights (Quality Jobs Act), amending Directive 2009/148/EC of the European Parliament and of the Council and Council Directives 89/391/EEC, 91/383/EEC, 92/29/EEC and 94/33/EC, and repealing Council Directives 89/654/EEC and 90/270/EEC",
-      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CONSIL:ST_17352_2026_ADD_5",
-      "doc_type": "Blog/News",
-      "programme": [
-        "Other/NA"
-      ],
-      "tech_area": [],
-      "stage": "NA",
-      "short": "References • Source — 20 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CONSIL:ST_17352_2026_ADD_5",
-      "amounts": []
-    },
-    {
-      "date": "2026-12-20T15:30:28.733433+00:00",
-      "title": "CONSIL:ST_17405_2026_INIT: Proposal for a REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL amending Regulation (EU) 2021/2115 as regards measures responding to the severe increase in fertiliser and energy prices due to the impact of the Middle East crisis, as regards enhancing water resilience and climate preparedness, and as regards simplification and the adaptation of certain interventions to the end of the CAP programming period, and amending Regulation (EU) 2021/2116 as regards the payment of advances and the scrutiny of transactions and repealing Council Regulation (EC) No 870/2004",
-      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CONSIL:ST_17405_2026_INIT",
-      "doc_type": "Blog/News",
-      "programme": [
-        "Other/NA"
-      ],
-      "tech_area": [],
-      "stage": "NA",
-      "short": "References • Source — 20 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CONSIL:ST_17405_2026_INIT",
-      "amounts": []
-    },
-    {
-      "date": "2026-12-20T15:30:27.034379+00:00",
-      "title": "SWD:2026:375:FIN: COMMISSION STAFF WORKING DOCUMENT EVALUATION Evaluation of EDIRPA Accompanying the document REPORT FROM THE COMMISSION TO THE EUROPEAN PARLIAMENT AND THE COUNCIL Evaluation of the Regulation (EU) 2023/2418 of the European Parliament and of the Council of 18 October 2023 on establishing an instrument for the reinforcement of the European defence industry through common procurement (EDIRPA)",
-      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=SWD:2026:375:FIN",
-      "doc_type": "Blog/News",
-      "programme": [
-        "Other/NA"
-      ],
-      "tech_area": [],
-      "stage": "NA",
-      "short": "References • Source — 20 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=SWD:2026:375:FIN",
-      "amounts": []
-    },
-    {
-      "date": "2026-12-20T15:30:25.606663+00:00",
-      "title": "CELEX:32026M12566: Commission Decision of 01/12/2026 declaring a concentration to be compatible with the common market (Case No COMP/M.12566 - TRITON FUND 6 / BUREAU VERITAS (GLOBAL FUEL TIC DIVISION)) according to Council Regulation (EC) No 139/2004 (Only the English text is authentic)",
-      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:32026M12566",
-      "doc_type": "Blog/News",
-      "programme": [
-        "Other/NA"
-      ],
-      "tech_area": [],
-      "stage": "NA",
-      "short": "References • Source — 20 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:32026M12566",
-      "amounts": []
-    },
-    {
-      "date": "2026-12-20T15:30:24.048215+00:00",
-      "title": "CELEX:32026M12201: Commission Decision of 13/06/2026 declaring a concentration to be compatible with the common market (Case No COMP/M.12201 - HOLCIM / XELLA) according to Council Regulation (EC) No 139/2004 (Only the English text is authentic)",
-      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:32026M12201",
-      "doc_type": "Blog/News",
-      "programme": [
-        "Other/NA"
-      ],
-      "tech_area": [],
-      "stage": "NA",
-      "short": "References • Source — 20 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:32026M12201",
-      "amounts": []
-    },
-    {
-      "date": "2026-12-20T15:30:22.509995+00:00",
-      "title": "CELEX:32026M12697: Commission Decision of 09/12/2026 declaring a concentration to be compatible with the common market (Case No COMP/M.12697 - LBG / APOLLO FUNDS / FERNANDO GROUP) according to Council Regulation (EC) No 139/2004 (Only the English text is authentic)",
-      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:32026M12697",
-      "doc_type": "Blog/News",
-      "programme": [
-        "Other/NA"
-      ],
-      "tech_area": [],
-      "stage": "NA",
-      "short": "References • Source — 20 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:32026M12697",
-      "amounts": []
-    },
-    {
-      "date": "2026-12-20T15:30:20.898587+00:00",
-      "title": "CONSIL:ST_17424_2026_ADD_3: ANNEX 3 to the Proposal for a Council Decision on the conclusion of the Free Trade Agreement between the European Union and Australia",
-      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CONSIL:ST_17424_2026_ADD_3",
-      "doc_type": "Blog/News",
-      "programme": [
-        "Other/NA"
-      ],
-      "tech_area": [],
-      "stage": "NA",
-      "short": "References • Source — 20 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CONSIL:ST_17424_2026_ADD_3",
-      "amounts": []
-    },
-    {
-      "date": "2026-12-20T15:30:19.307308+00:00",
-      "title": "PI_COM:Ares(2026)11951285: Proposal for a Regulation of the European Parliament and the Council amending ReFuelEU Aviation Regulation (EU) 2023/2405 with targeted revision and simplification measures",
-      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=PI_COM:Ares(2026)11951285",
-      "doc_type": "Blog/News",
-      "programme": [
-        "Other/NA"
-      ],
-      "tech_area": [],
-      "stage": "NA",
-      "short": "References • Source — 20 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=PI_COM:Ares(2026)11951285",
-      "amounts": []
-    },
-    {
-      "date": "2026-12-20T15:30:17.399235+00:00",
-      "title": "CONSIL:ST_17315_2026_INIT: Proposal for a REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL on the European system of national and regional accounts",
-      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CONSIL:ST_17315_2026_INIT",
-      "doc_type": "Blog/News",
-      "programme": [
-        "Other/NA"
-      ],
-      "tech_area": [],
-      "stage": "NA",
-      "short": "References • Source — 20 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CONSIL:ST_17315_2026_INIT",
-      "amounts": []
-    },
-    {
-      "date": "2026-12-20T15:30:14.530521+00:00",
-      "title": "CONSIL:ST_17468_2026_INIT: Proposal for a Regulation of the European Parliament and of the Council establishing a framework of measures for strengthening the Union innovation ecosystem and amending Regulation (EU) 2017/1001 (European Innovation Act) - Opinion of the European Economic and Social Committee",
-      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CONSIL:ST_17468_2026_INIT",
-      "doc_type": "Blog/News",
-      "programme": [
-        "Other/NA"
-      ],
-      "tech_area": [],
-      "stage": "NA",
-      "short": "References • Source — 20 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CONSIL:ST_17468_2026_INIT",
       "amounts": []
     }
   ]
