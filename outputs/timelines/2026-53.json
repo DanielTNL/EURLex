@@ -1,11 +1,661 @@
 {
   "schema": "timeline.v1",
   "window": {
-    "start": "2026-12-23T17:25:38.304191+00:00",
-    "end": "2026-12-30T17:25:38.304191+00:00",
+    "start": "2026-12-24T09:55:33.802857+00:00",
+    "end": "2026-12-31T09:55:33.802857+00:00",
     "timezone": "Europe/Amsterdam"
   },
   "events": [
+    {
+      "date": "2026-12-31T09:55:32.350226+00:00",
+      "title": "CELEX:52026SC0382: COMMISSION STAFF WORKING DOCUMENT EVALUATION Interim evaluation of the 2023-2027 strategic plans under the common agricultural policy Evaluation report",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:52026SC0382",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 31 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:52026SC0382",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-31T09:55:30.992177+00:00",
+      "title": "CONSIL:ST_17315_2026_ADD_22: ANNEX 2 ANNEX to the Proposal for a Regulation of the European Parliament and of the Council on the European system of national and regional accounts",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CONSIL:ST_17315_2026_ADD_22",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 31 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CONSIL:ST_17315_2026_ADD_22",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-31T09:55:29.562740+00:00",
+      "title": "CONSIL:ST_17315_2026_ADD_21: ANNEX 1 - PART 21/21 ANNEX to the Proposal for a Regulation of the European Parliament and of the Council on the European system of national and regional accounts",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CONSIL:ST_17315_2026_ADD_21",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 31 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CONSIL:ST_17315_2026_ADD_21",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-31T09:55:28.081310+00:00",
+      "title": "CELEX:52026SC0383: COMMISSION STAFF WORKING DOCUMENT EXECUTIVE SUMMARY OF THE EVALUATION Interim evaluation of the 2023-2027 strategic plans under the common agricultural policy",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:52026SC0383",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 31 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:52026SC0383",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-31T09:55:26.607654+00:00",
+      "title": "CONSIL:ST_17315_2026_ADD_13: ANNEX 1 - PART 13/21 ANNEX to the Proposal for a Regulation of the European Parliament and of the Council on the European system of national and regional accounts",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CONSIL:ST_17315_2026_ADD_13",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 31 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CONSIL:ST_17315_2026_ADD_13",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-31T09:55:25.228325+00:00",
+      "title": "CONSIL:ST_17315_2026_ADD_18: ANNEX 1 - PART 18/21 ANNEX to the Proposal for a Regulation of the European Parliament and of the Council on the European system of national and regional accounts",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CONSIL:ST_17315_2026_ADD_18",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 31 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CONSIL:ST_17315_2026_ADD_18",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-31T09:55:23.837620+00:00",
+      "title": "CELEX:52026SC0379: COMMISSION STAFF WORKING DOCUMENT EVALUATION Commission staff working document accompanying the independent interim evaluation report on the implementation of the Ukraine Facility",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:52026SC0379",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 31 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:52026SC0379",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-31T09:55:22.354889+00:00",
+      "title": "CELEX:52026SC0378: COMMISSION STAFF WORKING DOCUMENT 2026 Strategic Foresight Report Global perspectives",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:52026SC0378",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 31 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:52026SC0378",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-31T09:55:20.837281+00:00",
+      "title": "CONSIL:ST_17315_2026_ADD_5: ANNEX 1 - PART 5/21 ANNEX to the Proposal for a Regulation of the European Parliament and of the Council on the European system of national and regional accounts",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CONSIL:ST_17315_2026_ADD_5",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 31 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CONSIL:ST_17315_2026_ADD_5",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-31T09:55:19.396515+00:00",
+      "title": "CONSIL:ST_17315_2026_ADD_19: ANNEX 1 - PART 19/21 ANNEX to the Proposal for a Regulation of the European Parliament and of the Council on the European system of national and regional accounts",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CONSIL:ST_17315_2026_ADD_19",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 31 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CONSIL:ST_17315_2026_ADD_19",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-31T09:55:17.872514+00:00",
+      "title": "PI_COM:Ares(2026)12050488: COMMISSION DELEGATED REGULATION (EU) …/... supplementing Directives (EU) 2018/2001 and (EU) 2024/1788 of the European Parliament and of the Council by specifying a methodology for assessing greenhouse gas emissions savings from renewable fuels of non-biological origin and from low-carbon fuels and repealing Commission Delegated Regulations (EU) 2023/1185 and (EU) 2025/2359",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=PI_COM:Ares(2026)12050488",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 31 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=PI_COM:Ares(2026)12050488",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-31T09:55:16.559731+00:00",
+      "title": "CELEX:52026SC0380: COMMISSION STAFF WORKING DOCUMENT EXECUTIVE SUMMARY OF THE EVALUATION of the Commission staff working document accompanying the independent interim evaluation report on the implementation of the Ukraine Facility",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:52026SC0380",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 31 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:52026SC0380",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-31T09:55:15.128018+00:00",
+      "title": "CONSIL:ST_17315_2026_ADD_17: ANNEX 1 - PART 17/21 ANNEX to the Proposal for a Regulation of the European Parliament and of the Council on the European system of national and regional accounts",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CONSIL:ST_17315_2026_ADD_17",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 31 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CONSIL:ST_17315_2026_ADD_17",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-31T09:55:13.695947+00:00",
+      "title": "CONSIL:ST_17315_2026_ADD_15: ANNEX 1 - PART 15/21 ANNEX to the Proposal for a Regulation of the European Parliament and of the Council on the European system of national and regional accounts",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CONSIL:ST_17315_2026_ADD_15",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 31 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CONSIL:ST_17315_2026_ADD_15",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-31T09:55:12.238949+00:00",
+      "title": "CONSIL:ST_17315_2026_ADD_16: ANNEX 1 - PART 16/21 ANNEX to the Proposal for a Regulation of the European Parliament and of the Council on the European system of national and regional accounts",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CONSIL:ST_17315_2026_ADD_16",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 31 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CONSIL:ST_17315_2026_ADD_16",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-31T09:55:10.760147+00:00",
+      "title": "CONSIL:ST_17315_2026_ADD_20: ANNEX 1 - PART 20/21 ANNEX to the Proposal for a Regulation of the European Parliament and of the Council on the European system of national and regional accounts",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CONSIL:ST_17315_2026_ADD_20",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 31 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CONSIL:ST_17315_2026_ADD_20",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-31T09:55:09.229994+00:00",
+      "title": "CONSIL:ST_17315_2026_ADD_4: ANNEX 1 - PART 4/21 ANNEX to the Proposal for a Regulation of the European Parliament and of the Council on the European system of national and regional accounts",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CONSIL:ST_17315_2026_ADD_4",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 31 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CONSIL:ST_17315_2026_ADD_4",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-31T09:55:07.733087+00:00",
+      "title": "CONSIL:ST_17261_2026_INIT: Proposal for a REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL on establishing a framework of measures to facilitate the transport of military equipment, goods and personnel across the Union - Letter to the Chairs of the European Parliament's SEDE and TRAN Committees",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CONSIL:ST_17261_2026_INIT",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 31 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CONSIL:ST_17261_2026_INIT",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-31T09:55:06.191506+00:00",
+      "title": "CELEX:32026M12667: Commission Decision of 17/12/2026 declaring a concentration to be compatible with the common market (Case No COMP/M.12667 - HSAM / KENON / ANTIN / VICINITY ENERGY) according to Council Regulation (EC) No 139/2004 (Only the English text is authentic)",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:32026M12667",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 31 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:32026M12667",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-31T09:55:04.596073+00:00",
+      "title": "CELEX:52026DC0709: Recommendation for a COUNCIL RECOMMENDATION with a view to bringing an end to the situation of an excessive deficit in Hungary",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:52026DC0709",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 31 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:52026DC0709",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-31T09:55:03.149619+00:00",
+      "title": "CELEX:52026PC0711: Recommendation for a COUNCIL DECISION giving notice to Bulgaria to take measures for the deficit reduction judged necessary in order to remedy the situation of excessive deficit",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:52026PC0711",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 31 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:52026PC0711",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-31T09:55:01.675682+00:00",
+      "title": "CONSIL:ST_17534_2026_INIT: OPINION European Economic and Social Committee - Proposal for a REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL establishing a framework for measures in Member States to safeguard housing affordability and availability (Affordable Housing Act) [COM(2026)599 - 2026/0268 (COD)]",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CONSIL:ST_17534_2026_INIT",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 31 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CONSIL:ST_17534_2026_INIT",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-31T09:55:00.152336+00:00",
+      "title": "CELEX:02022D0911-20261114: Decision (EU) 2022/911 of the European Central Bank of 19 April 2022 concerning the terms and conditions of TARGET-ECB and repealing Decision ECB/2007/7 (ECB/2022/22)",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:02022D0911-20261114",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 31 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:02022D0911-20261114",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-31T09:54:58.609715+00:00",
+      "title": "CELEX:02014R0909-20271011: Regulation (EU) No 909/2014 of the European Parliament and of the Council of 23 July 2014 on improving securities settlement in the European Union and on central securities depositories and amending Directives 98/26/EC and 2014/65/EU and Regulation (EU) No 236/2012 (Text with EEA relevance)",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:02014R0909-20271011",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 31 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:02014R0909-20271011",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-31T09:54:56.970998+00:00",
+      "title": "CELEX:02009L0065-20270416: Directive 2009/65/EC of the European Parliament and of the Council of 13 July 2009 on the coordination of laws, regulations and administrative provisions relating to undertakings for collective investment in transferable securities (UCITS) (recast) (Text with EEA relevance)",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:02009L0065-20270416",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 31 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:02009L0065-20270416",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-31T09:54:55.556449+00:00",
+      "title": "CELEX:52026DC0712: REPORT FROM THE COMMISSION TO THE COUNCIL Report on the emergency measures addressing the serious economic difficulties caused by Russia’s actions in the context of the war of aggression against Ukraine pursuant to Article 5 of Council Regulation (EU) No 2025/2600",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:52026DC0712",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 31 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:52026DC0712",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-31T09:54:53.945350+00:00",
+      "title": "CELEX:52026DC0708: Recommendation for a COUNCIL RECOMMENDATION allowing Lithuania to deviate from the maximum growth rates of net expenditure as set by the Council under Regulation (EU) 2024/1263 of the European Parliament and of the Council (Activation of the national escape clause)",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:52026DC0708",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 31 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:52026DC0708",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-31T09:54:52.415355+00:00",
+      "title": "CELEX:02023R1542-20261111: Regulation (EU) 2023/1542 of the European Parliament and of the Council of 12 July 2023 concerning batteries and waste batteries, amending Directive 2008/98/EC and Regulation (EU) 2019/1020 and repealing Directive 2006/66/EC (Text with EEA relevance)",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:02023R1542-20261111",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 31 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:02023R1542-20261111",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-31T09:54:50.836642+00:00",
+      "title": "CELEX:02019R0452-20261207: Regulation (EU) 2019/452 of the European Parliament and of the Council of 19 March 2019 establishing a framework for the screening of foreign direct investments into the Union",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:02019R0452-20261207",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 31 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:02019R0452-20261207",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-31T09:54:49.463121+00:00",
+      "title": "CELEX:02012D0119-20261120: Commission Implementing Decision of 10 February 2012 laying down rules concerning guidance on the collection of data and on the drawing up of BAT reference documents and on their quality assurance referred to in Directive 2010/75/EU of the European Parliament and of the Council on industrial emissions (notified under document C(2012) 613) (Text with EEA relevance) (2012/119/EU)",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:02012D0119-20261120",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 31 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:02012D0119-20261120",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-31T09:54:48.094789+00:00",
+      "title": "CELEX:52026DC0714: REPORT FROM THE COMMISSION TO THE EUROPEAN PARLIAMENT AND THE COUNCIL Ninth Report under the Visa Suspension Mechanism",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:52026DC0714",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 31 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:52026DC0714",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-31T09:54:46.638413+00:00",
+      "title": "CELEX:62026TO0399(01): Order of the President of the General Court of 23 December 2026.#Lanxess Deutschland GmbH and Microbial Control (Switzerland) GmbH v European Chemicals Agency.#Interim measures – Biocidal products – List of active substances and their suppliers provided for in Article 95 of Regulation (EU) No 528/2012 – Inclusion of a company in the list as an authorised supplier of the active substance 2‑bromo‑2‑nitropropane‑1,3‑diol (Bronopol) in product-types 2, 6, 11 and 12 – Application for suspension of operation of a measure – No urgency.#Case T-399/26 R.",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:62026TO0399(01)",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 31 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:62026TO0399(01)",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-31T09:54:45.211187+00:00",
+      "title": "CELEX:62026TO0400(01): Order of the President of the General Court of 23 December 2026.#Troy Chemical Company BV v European Chemicals Agency.#Interim measures – Biocidal products – List of active substances and their suppliers provided for in Article 95 of Regulation (EU) No 528/2012 – Inclusion of a company in the list as an authorised supplier of the active substance (ethylenedioxy)dimethanol (reaction products of ethylene glycol with paraformaldehyde (EGForm)) (EDDM) in product-types 6 and 11 to 13 – Application for suspension of operation of a measure – No urgency.#Case T-400/26 R.",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:62026TO0400(01)",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 31 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:62026TO0400(01)",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-31T09:54:43.812195+00:00",
+      "title": "CELEX:52026SC0384: COMMISSION STAFF WORKING DOCUMENT Accompanying the Report from the Commission to the European Parliament and the Council NINTH REPORT UNDER THE VISA SUSPENSION MECHANISM",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:52026SC0384",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 31 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:52026SC0384",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-31T09:54:42.343345+00:00",
+      "title": "CELEX:62026TO0412(01): Order of the President of the General Court of 23 December 2026.#Microbial Control (Switzerland) GmbH v European Chemicals Agency.#Interim measures – Biocidal products – List of active substances and their suppliers provided for in Article 95 of Regulation (EU) No 528/2012 – Inclusion of a company in the list as an authorised supplier of the active substance 2‑octyl‑2H‑isothiazol‑3‑one (OIT) in product-types 6, 7 and 11 – Application for suspension of operation of a measure – No urgency.#Case T-412/26 R.",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:62026TO0412(01)",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 31 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:62026TO0412(01)",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-31T09:54:40.914858+00:00",
+      "title": "CELEX:62026TO0402(01): Order of the President of the General Court of 23 December 2026.#Innovative Water Care Europe SAS v European Chemicals Agency.#Interim measures – Biocidal products – List of active substances and their suppliers provided for in Article 95 of Regulation (EU) No 528/2012 – Inclusion of a company in the list as an authorised supplier of the active substance active bromine and active chlorine released from the reaction mass of 1,3‑dibromo‑5,5‑dimethylimidazolidine‑2,4‑dione; 1,3‑dichloro‑5,5‑dimethylimidazolidine‑2,4‑dione; 1‑bromo‑3‑chloro‑5,5‑dimethylimidazolidine‑2,4‑dione and 3‑bromo‑1‑chloro‑5,5‑dimethylimidazolidine‑2,4‑dione (BCDMH) in product-types 2, 11 and 12 – Application for suspension of operation of a measure – No urgency.#Case T-402/26 R.",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:62026TO0402(01)",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 31 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:62026TO0402(01)",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-31T09:54:39.233335+00:00",
+      "title": "SWD:2026:385:FIN: COMMISSION STAFF WORKING DOCUMENT EVALUATION of the Decision (EU) 2022/313, Decision (EU) 2022/1201, Decision (EU) 2022/1628 and the Regulation (EU) 2022/2463 by the European Parliament and the Council Providing Macro Financial Assistance operations to Ukraine (2022-2023)",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=SWD:2026:385:FIN",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 31 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=SWD:2026:385:FIN",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-31T09:54:37.743519+00:00",
+      "title": "CELEX:52026PC0713: Proposal for a COUNCIL REGULATION amending Regulation (EU) 2017/1151 as regards the utility factors for off-vehicle charging hybrid electric vehicles",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:52026PC0713",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 31 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:52026PC0713",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-31T09:54:36.279877+00:00",
+      "title": "CONSIL:ST_17557_2026_INIT: REPORT FROM THE COMMISSION on the functioning of the interconnection between the information and communication system referred to in Article 34 of Regulation (EU) 2019/1020 and the Safety Gate Portal",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CONSIL:ST_17557_2026_INIT",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 31 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CONSIL:ST_17557_2026_INIT",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-31T09:54:34.882570+00:00",
+      "title": "CELEX:02005R1183-20261028: Council Regulation (EC) No 1183/2005 of 18 July 2005 concerning restrictive measures in view of the situation in the Democratic Republic of the Congo",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:02005R1183-20261028",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 31 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:02005R1183-20261028",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-31T09:54:33.331889+00:00",
+      "title": "CELEX:02014O0060-20261130: Guideline (EU) 2015/510 of the European Central Bank of 19 December 2014 on the implementation of the Eurosystem monetary policy framework (General Documentation Guideline) (ECB/2014/60) (recast)",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:02014O0060-20261130",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 31 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:02014O0060-20261130",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-31T09:54:31.740984+00:00",
+      "title": "CELEX:02010D0788-20261027: Council Decision 2010/788/CFSP of 20 December 2010 concerning restrictive measures in view of the situation in the Democratic Republic of the Congo",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:02010D0788-20261027",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 31 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:02010D0788-20261027",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-31T09:54:30.189285+00:00",
+      "title": "CELEX:02025R1155-20261112: Commission Delegated Regulation (EU) 2025/1155 of 12 June 2025 supplementing Regulation (EU) No 600/2014 of the European Parliament and of the Council with regard to regulatory technical standards specifying the input and output data of consolidated tapes, the synchronisation of business clocks and the revenue redistribution by the consolidated tape provider for shares and ETFs, and repealing Commission Delegated Regulation (EU) 2017/574 (Text with EEA relevance)",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:02025R1155-20261112",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 31 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:02025R1155-20261112",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-31T09:54:28.744004+00:00",
+      "title": "CELEX:02020R1998-20261203: Council Regulation (EU) 2020/1998 of 7 December 2020 concerning restrictive measures against serious human rights violations and abuses",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:02020R1998-20261203",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 31 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:02020R1998-20261203",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-31T09:54:27.327257+00:00",
+      "title": "CELEX:02008L0068-20261227: Directive 2008/68/EC of the European Parliament and of the Council of 24 September 2008 on the inland transport of dangerous goods (Text with EEA relevance)",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:02008L0068-20261227",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 31 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:02008L0068-20261227",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-31T09:54:25.782290+00:00",
+      "title": "CELEX:02014R0806-20270130: Regulation (EU) No 806/2014 of the European Parliament and of the Council of 15 July 2014 establishing uniform rules and a uniform procedure for the resolution of credit institutions and certain investment firms in the framework of a Single Resolution Mechanism and a Single Resolution Fund and amending Regulation (EU) No 1093/2010",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:02014R0806-20270130",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 31 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:02014R0806-20270130",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-31T09:54:24.207452+00:00",
+      "title": "CELEX:02014R0833-20261218: Council Regulation (EU) No 833/2014 of 31 July 2014 concerning restrictive measures in view of Russia's actions destabilising the situation in Ukraine",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:02014R0833-20261218",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 31 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=CELEX:02014R0833-20261218",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-30T23:00:00+00:00",
+      "title": "OJ:C_202606689: List of members of the primary dealer network",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=OJ:C_202606689",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 30 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=OJ:C_202606689",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-30T23:00:00+00:00",
+      "title": "OJ:L_202602814: Commission Regulation (EU) 2026/2814 of 16 December 2026 declaring certain categories of aid compatible with the internal market in application of Articles 107 and 108 of the Treaty on the Functioning of the European Union, amending Regulations (EU) 2022/2472, (EU) 2022/2473, and (EU) 2026/562",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=OJ:L_202602814",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 30 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=OJ:L_202602814",
+      "amounts": []
+    },
+    {
+      "date": "2026-12-30T23:00:00+00:00",
+      "title": "OJ:C_202606644: Communication from the Commission – Guidelines on State aid for rescuing and restructuring non-financial undertakings in difficulty",
+      "url": "https://eur-lex.europa.eu/legal-content/AUTO/?uri=OJ:C_202606644",
+      "doc_type": "Blog/News",
+      "programme": [
+        "Other/NA"
+      ],
+      "tech_area": [],
+      "stage": "NA",
+      "short": "References • Source — 30 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=OJ:C_202606644",
+      "amounts": []
+    },
     {
       "date": "2026-12-30T17:25:36.571551+00:00",
       "title": "CELEX:32026M12667: Commission Decision of 17/12/2026 declaring a concentration to be compatible with the common market (Case No COMP/M.12667 - HSAM / KENON / ANTIN / VICINITY ENERGY) according to Council Regulation (EC) No 139/2004 (Only the English text is authentic)",
@@ -5622,35 +6272,6 @@
       "stage": "NA",
       "short": "References • Source — 24 Dec 2026 — https://eur-lex.europa.eu/legal-content/AUTO/?uri=COM:2026:713:FIN",
       "amounts": []
-    },
-    {
-      "date": "2026-12-24T00:00:00+00:00",
-      "title": "Interview with Frankfurter Allgemeine Zeitung",
-      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
-      "doc_type": "Guidance/Notice",
-      "programme": [
-        "Other/NA"
-      ],
-      "tech_area": [
-        "AI/Autonomy",
-        "Cybersecurity"
-      ],
-      "stage": "NA",
-      "short": "24 December 2026 Ms Schnabel, you are leaving the ECB’s Executive Board on 3 January. What kind of ECB are you leaving behind? The ECB has emerged stronger under Christine Lagarde’s leadership. We have adopted a new monetary policy strategy",
-      "amounts": [
-        {
-          "amount": 2.0,
-          "currency": "EUR"
-        },
-        {
-          "amount": 150.0,
-          "currency": "EUR"
-        },
-        {
-          "amount": 2.0,
-          "currency": "EUR"
-        }
-      ]
     }
   ]
 }
